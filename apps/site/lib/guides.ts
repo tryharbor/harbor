@@ -33,6 +33,10 @@ export const KIND_LABEL: Record<Kind, string> = { start: 'Start', cost: 'Costs',
 export type Guide = {
   slug: string; title: string; description: string; answer: string; trade: string; kind: Kind;
   published: string; updated: string; author: string; html: string; minutes: number; faq: { q: string; a: string }[];
+  /** The source text, for llms-full.txt. */
+  markdown: string;
+  /** Shorter title and description for search results and shares (the page keeps the full ones). */
+  seoTitle?: string; seoDescription?: string;
 };
 
 const DIR = join(process.cwd(), 'content', 'guides');
@@ -63,7 +67,10 @@ function load(file: string): Guide {
     slug, kind, trade, published, updated,
     author: typeof data.author === 'string' && data.author ? data.author : 'Derek',
     title: need('title'), description: need('description'), answer: need('answer'),
+    ...(typeof data.seoTitle === 'string' && data.seoTitle ? { seoTitle: data.seoTitle } : {}),
+    ...(typeof data.seoDescription === 'string' && data.seoDescription ? { seoDescription: data.seoDescription } : {}),
     html: marked.parse(body, { async: false }),
+    markdown: body,
     minutes: Math.max(1, Math.round(words / 230)),
     faq: extractFaq(body),
   };

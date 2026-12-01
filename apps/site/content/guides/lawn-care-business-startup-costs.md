@@ -1,6 +1,7 @@
 ---
 title: How much does it cost to start a lawn care business in 2026?
 description: An itemized budget for starting a lawn mowing business, at three levels, with mower, trimmer and insurance prices checked in November 2026.
+seoTitle: "Lawn care business startup costs in 2026"
 answer: A one-person lawn care business can start for about $1,050 with a good push mower, a trimmer, safety gear and a month of insurance, using a vehicle you already have. A typical setup with a commercial walk-behind, an edger and an LLC is about $3,100. Adding a zero-turn mower takes it to about $7,800.
 trade: lawn-care
 kind: cost

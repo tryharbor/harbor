@@ -2,6 +2,8 @@
 title: "Social media schedulers with an API or MCP server (2026)"
 date: 2026-10-30
 description: Which schedulers you can drive from Claude, ChatGPT, Cursor or a script, which plan you need, and whether the assistant can publish without a person checking first. 22 tools, checked October 23, 2026.
+seoTitle: "Social media schedulers with an API or MCP (2026)"
+seoDescription: "Which of 22 schedulers you can drive from Claude, ChatGPT, Cursor or a script, which plan you need, and whether a person checks first."
 author: Derek
 tags: [comparison, mcp, api, ai]
 ---

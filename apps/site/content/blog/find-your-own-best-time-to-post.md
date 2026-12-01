@@ -2,6 +2,7 @@
 title: How to find your own best time to post
 date: 2026-10-23
 description: Best-time charts are averages across millions of accounts. Here is a four-week test that finds the slots that work for your audience, using only the numbers each platform already gives you.
+seoDescription: "Best-time charts are averages. A four-week test finds the slots that work for your own audience, using numbers each platform already gives you."
 author: Derek
 tags: [scheduling, analytics, how-to]
 ---

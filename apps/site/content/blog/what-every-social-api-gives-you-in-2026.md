@@ -2,6 +2,8 @@
 title: What every social API actually gives you in 2026
 date: 2026-10-16
 description: I built direct integrations with X, LinkedIn, Instagram and Threads. Here is what each one lets you post, what it tells you afterwards, what it costs, and the surprises.
+seoTitle: "What every social API gives you in 2026"
+seoDescription: "What the X, LinkedIn, Instagram and Threads APIs let you post, what they report back, what they cost, and the surprises."
 author: Derek
 tags: [apis, publishing, analytics, build]
 ---
@@ -97,3 +99,21 @@ Threads uses the same Meta developer account as Instagram, but a separate app wi
 5. **Budget for X, and only for X.** The other three are free within rate limits. X is cheap per call, but it adds up if you poll carelessly.
 
 All four adapters are open source in [the Harbor repo](https://github.com/tryharbor/harbor), with a sandbox that simulates every platform's limits so you can build against them without keys. The setup guide for registering your own apps is in [docs/setup/platform-apps.md](https://github.com/tryharbor/harbor/blob/main/docs/setup/platform-apps.md).
+
+## FAQ
+
+### Which social media APIs are free to post with?
+
+LinkedIn, Instagram and Threads are free within their rate limits. X is pay per use: about $0.015 a post, about $0.20 for a post with a link, and $0.005 for each metrics read.
+
+### Does the LinkedIn API give post metrics?
+
+Not without partner access. Posting is self-serve and approved instantly, but post metrics, replies and refresh tokens are for approved partners only.
+
+### Can you post a thread through the API?
+
+On X and Threads, yes: each part is a reply to the one before. LinkedIn and Instagram have no threads; on Instagram the nearest thing is a carousel of 2 to 10 items.
+
+### How long do access tokens last?
+
+X tokens last 2 hours and refresh. LinkedIn tokens last about 60 days and can't be refreshed without partner access, so you reconnect. Instagram and Threads tokens last 60 days and refresh.

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { Reveal } from '../../../components/reveal';
 import { CtaBand } from '../../../components/ui';
 import { formatDate, getPost, getPosts } from '../../../lib/blog';
+import { getGuides } from '../../../lib/guides';
 import '../blog.css';
 import { JsonLd, blogPosting, faqPage } from '../../../lib/jsonld';
 
@@ -19,13 +20,15 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return { title: 'Not found' };
+  const title = post.seoTitle ?? post.title;
+  const description = post.seoDescription ?? post.description;
   return {
-    title: post.title,
-    description: post.description,
+    title,
+    description,
     authors: [{ name: post.author }],
     alternates: { canonical: `/blog/${post.slug}`, types: { 'application/rss+xml': '/blog/rss.xml' } },
-    openGraph: { type: 'article', title: post.title, description: post.description, url: `/blog/${post.slug}`, publishedTime: post.date, ...(post.updated ? { modifiedTime: post.updated } : {}), authors: [post.author], tags: post.tags },
-    twitter: { card: 'summary_large_image', title: post.title, description: post.description },
+    openGraph: { type: 'article', title, description, url: `/blog/${post.slug}`, publishedTime: post.date, ...(post.updated ? { modifiedTime: post.updated } : {}), authors: [post.author], tags: post.tags },
+    twitter: { card: 'summary_large_image', title, description },
   };
 }
 
@@ -34,6 +37,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) notFound();
   const others = getPosts().filter((p) => p.slug !== post.slug).slice(0, 2);
+  // The general guide first, then how to start each trade: blog readers who are starting from zero land on them.
+  const starters = getGuides().filter((g) => g.kind === 'start' || g.trade === 'general').slice(0, 6);
 
   return (
     <>
@@ -60,6 +65,13 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           </header>
           <Reveal delay={200}>
             <div className="prose blog-prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+          </Reveal>
+          <Reveal delay={220}>
+            <aside className="prose blog-prose" aria-label="Guides for starting a business">
+              <h2>Starting a business from zero?</h2>
+              <p>Harbor’s guides cover what it costs to start, what to charge and how to find the first customers, with every number sourced and dated.</p>
+              <ul>{starters.map((g) => <li key={g.slug}><Link href={`/guides/${g.slug}`}>{g.title}</Link></li>)}</ul>
+            </aside>
           </Reveal>
         </div>
       </article>

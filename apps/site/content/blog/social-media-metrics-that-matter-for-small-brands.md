@@ -2,6 +2,8 @@
 title: The social media metrics that matter for small brands
 date: 2026-11-02
 description: Followers and likes are the easiest numbers to watch and the least useful. Here are the metrics that tell a small brand whether its posts are working, what each platform reports, and how to read them.
+seoTitle: "Social media metrics that matter for small brands"
+seoDescription: "Followers and likes are the least useful numbers. The metrics that show whether a small brand's posts are working, and what each platform reports."
 author: Derek
 tags: [analytics, metrics, how-to]
 ---

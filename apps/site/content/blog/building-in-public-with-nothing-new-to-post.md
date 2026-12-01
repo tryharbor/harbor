@@ -2,6 +2,8 @@
 title: What to post when you're building in public and nothing new happened
 date: 2026-11-06
 description: Most weeks of building have no launch and no milestone. Here are ten kinds of posts you can write from work you already did, with an example of each, and how to pick one in five minutes.
+seoTitle: "Building in public with nothing new to post"
+seoDescription: "Most weeks have no launch. Ten kinds of posts you can write from work you already did, with an example of each."
 author: Derek
 tags: [building in public, writing, ideas]
 ---

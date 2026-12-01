@@ -1,4 +1,5 @@
 import { getPosts } from './blog';
+import { getGuides, TRADES } from './guides';
 import { PRICING } from './pricing';
 import { COMPARISONS } from './compare';
 import { FEATURES, SITE } from './site';
@@ -10,18 +11,19 @@ import { USE_CASES } from './use-cases';
  */
 export function llmsTxt(): string {
   const posts = getPosts();
+  const guides = getGuides();
   return `# Harbor
 
 > ${SITE.description}
 
-Harbor is software for builders who run more than one brand: a product, a side project, their own name or clients. It is a content strategist, not just a scheduler: it keeps a memory per brand, plans each week from what actually performed, drafts posts for each platform, publishes directly to X, LinkedIn, Instagram and Threads, and measures every post against the brand's own median. AI agents in Harbor propose posts; a person approves every post before it is published.
+Harbor is for people starting a business, especially a local service business such as cleaning, lawn care, dog grooming, photography or a home bakery. You describe the business once (what you sell, who buys it, what it costs, how it looks), and Harbor uses that for everything else: it builds the website or the app, writes the posts, and shows the money coming in. Harbor also publishes free, sourced guides on starting a service business: what it costs, what to charge and how to find the first customers.
 
 Key facts:
-- Harbor (opening soon, early pricing): ${PRICING.map((p) => `${p.name} ${p.price}${p.per} (${p.limit.replace(/\.$/, '').replace(/^./, (c: string) => c.toLowerCase())})`).join('; ')}. Priced per business, not per seat; plans include monthly app builds, and your own AI key works on any plan.
-- Platforms: X, LinkedIn, Instagram and Threads, published directly through each platform's own API.
-- Measurement: each post is measured at 1 hour, 6 hours, 24 hours, 3 days and 7 days, and compared with the brand's median for the same platform at the same age. 1.3x or more is "outperformed", under 0.7x "underperformed", fewer than 3 comparable posts "inconclusive".
-- Agents: weekly plan, repurpose a winner, voice check, weekly digest and voice refresh. Automations run them on a schedule or when a post outperforms. Agents never publish on their own.
-- MCP server: AI agents such as Claude can read Brand Memory, check best times, draft and propose posts with an API key. Proposals wait for approval.
+- Harbor (opening soon, early pricing): ${PRICING.map((p) => `${p.name} ${p.price}${p.per} (${p.limit.replace(/\.$/, '').replace(/^./, (c: string) => c.toLowerCase())})`).join('; ')}. Priced per business, not per seat; plans include monthly app builds.
+- Build: a hosted website written from the business's own details, with a contact form, in one of three designs; or a full app with sign-in, a database and payments, built from a plain description.
+- Market: posts written in the business's voice for Instagram, LinkedIn, X and Threads. The owner picks and approves each one; Harbor never posts on its own.
+- Money: revenue from Stripe and anything added by hand, spending and runway, per business.
+- Guides: every figure in Harbor's guides comes with its source and the date it was checked.
 
 ## Product
 
@@ -30,7 +32,7 @@ ${FEATURES.map((f) => `- [${f.name}](${SITE.url}${f.href}): ${f.short}`).join('\
 
 ## Use it
 
-- [Pricing](${SITE.url}/pricing): Cloud plans per brand; FAQ
+- [Pricing](${SITE.url}/pricing): plans per business; FAQ
 - [Developers](${SITE.url}/developers): MCP server, tools and scopes, REST API, API keys
 
 ## Use cases
@@ -40,6 +42,10 @@ ${USE_CASES.map((u) => `- [${u.metaTitle}](${SITE.url}/use-cases/${u.slug}): ${u
 ## Comparisons
 
 ${COMPARISONS.map((c) => `- [Harbor vs ${c.name}](${SITE.url}/compare/${c.slug}) (checked ${c.checkedOn}): ${c.answer}`).join('\n') || '- Coming soon'}
+
+## Guides: starting a service business
+
+${guides.map((g) => `- [${g.title}](${SITE.url}/guides/${g.slug}) (${TRADES[g.trade]}, updated ${g.updated}): ${g.answer}`).join('\n')}
 
 ## Blog
 
@@ -53,10 +59,17 @@ ${posts.map((p) => `- [${p.title}](${SITE.url}/blog/${p.slug}): ${p.description}
 `;
 }
 
-/** llms.txt plus the full text of every blog post, so an assistant can answer from the source. */
+/** llms.txt plus the full text of every guide and blog post, so an assistant can answer from the source. */
 export function llmsFullTxt(): string {
   const posts = getPosts();
+  const guides = getGuides();
   return `${llmsTxt()}
+---
+
+# Guides in full
+
+${guides.map((g) => `## ${g.title}\n\n${SITE.url}/guides/${g.slug} · published ${g.published} · updated ${g.updated} · ${g.author}\n\n${g.answer}\n\n${g.markdown.trim()}`).join('\n\n---\n\n')}
+
 ---
 
 # Blog posts in full

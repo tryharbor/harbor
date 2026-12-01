@@ -2,6 +2,7 @@
 title: How Harbor's approvals inbox works
 date: 2026-10-17
 description: Every post Harbor's agents, automations and MCP clients propose lands in one inbox, with the time slot, the reason and a voice check. Here is what a card shows, what each button does, and what it doesn't do yet.
+seoDescription: "Every post Harbor's agents and automations propose lands in one inbox. What a card shows, what each button does, and what it doesn't do yet."
 author: Derek
 tags: [approvals, agents, mcp, workflow]
 ---

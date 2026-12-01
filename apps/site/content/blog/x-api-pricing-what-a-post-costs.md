@@ -2,6 +2,7 @@
 title: "X API pricing in 2026: what a post actually costs"
 date: 2026-10-17
 description: X's API is pay-per-use now. A post costs $0.015, a post with a link $0.20, and reading a post's metrics $0.005. Here is what that adds up to for a real posting schedule, and what people get wrong.
+seoDescription: "X's API is pay-per-use: $0.015 a post, $0.20 with a link, $0.005 to read metrics. What that adds up to for a real posting schedule."
 author: Derek
 tags: [x, apis, pricing]
 ---

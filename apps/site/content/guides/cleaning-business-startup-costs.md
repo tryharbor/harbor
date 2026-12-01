@@ -1,6 +1,7 @@
 ---
 title: How much does it cost to start a cleaning business in 2026?
 description: An itemized budget for starting a house cleaning business, at three levels, with real prices checked in November 2026.
+seoTitle: "Cleaning business startup costs in 2026"
 answer: A one-person house cleaning business can start for about $370 if you use your own vacuum and stay a sole proprietor. A typical setup with a commercial vacuum, insurance, a bond and an LLC comes to about $1,200–$1,400. A fuller launch with a year of insurance and some advertising runs about $2,200.
 trade: cleaning
 kind: cost

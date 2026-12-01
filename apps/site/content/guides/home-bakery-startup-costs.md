@@ -1,6 +1,7 @@
 ---
 title: How much does it cost to start a home bakery in 2026?
 description: An itemized budget for starting a home bakery at three levels, with mixer, pan, packaging, label, permit and insurance prices checked in November 2026.
+seoTitle: "Home bakery startup costs in 2026"
 answer: A home bakery can start for about $343 with a mixer you already have, plus a scale, pans, decorating tools, boxes, labels, a $15 food safety course and a month of insurance. A typical setup with a KitchenAid stand mixer and a year of insurance is about $1,123. A custom cake setup with a bowl-lift mixer and Washington's $355 permit is about $1,713.
 trade: home-bakery
 kind: cost

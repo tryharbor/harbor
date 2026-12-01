@@ -2,6 +2,8 @@
 title: Learning a brand's voice from what actually performed
 date: 2026-10-16
 description: Most brand-voice tools learn from what you paste in once. Harbor's voice refresh looks at which posts beat the brand's own median, and proposes rule changes with the evidence attached.
+seoTitle: "Learning a brand's voice from what performed"
+seoDescription: "Harbor's voice refresh looks at which posts beat the brand's own median and proposes rule changes, with the evidence attached."
 author: Derek
 tags: [brand memory, insights, jasper]
 ---
@@ -75,6 +77,24 @@ You can also save anything to Brand Memory by hand: a post, a reply, a whole rep
 I want to be careful about what this claims. The analysis is deterministic and deliberately simple. It counts features; it doesn't understand your writing. Three posts on each side is a low bar, and a lift is a correlation, not a cause. A first-person post might do well because of what it says, not because it starts with "I".
 
 That's exactly why every change is a proposal with its numbers attached, not an automatic edit. The refresh does the counting. You decide whether the pattern is real.
+
+## FAQ
+
+### How does Harbor learn a brand's voice from performance?
+
+Its voice refresh looks at the brand's posts from the last 90 days that have a verdict, counts simple features (opening with a number or a question, length, lists, images) and compares posts with and without each feature against the brand's own median. Features with a clear lift become proposed "do" or "avoid" rules.
+
+### Does Harbor change my brand voice on its own?
+
+No. Every proposed change lands in Approvals with the numbers behind it, and you accept or reject it. Accepted rules keep links to the posts that taught them.
+
+### What counts as an outperforming post?
+
+A post at 1.3 times the brand's own median or more, for the same platform at the same age. Under 0.7 times is underperformed, and with fewer than three comparable posts the verdict is inconclusive.
+
+### How is this different from Jasper's Brand Voice?
+
+Jasper builds a voice from the samples you give it, with a similar structure of summary, values, rules and excerpts. It doesn't publish your posts, so it never sees how they did. Harbor's voice keeps learning from results.
 
 ## Try it
 

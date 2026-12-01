@@ -2,6 +2,8 @@
 title: "Typefully vs Hypefury vs Tweet Hunter (2026): which is still worth it for X and LinkedIn"
 date: 2026-10-26
 description: Hypefury dropped X this summer, Typefully repriced twice, and X restricted automated replies. Here's where the three writing tools stand for founders on X and LinkedIn, with prices, platforms, growth features and the rules they bump into. Checked October 23, 2026.
+seoTitle: "Typefully vs Hypefury vs Tweet Hunter (2026)"
+seoDescription: "Hypefury dropped X, Typefully repriced twice and X restricted automated replies. Where the three stand now, with prices. Checked October 23, 2026."
 author: Derek
 tags: [comparison, x, linkedin, writing]
 ---

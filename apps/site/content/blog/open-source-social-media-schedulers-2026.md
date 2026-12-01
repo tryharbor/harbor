@@ -2,6 +2,8 @@
 title: Open-source social media schedulers compared (2026)
 date: 2026-10-17
 description: Postiz, Mixpost, BrightBean Studio, TryPost, Shoutrrr and Harbor, compared on license, what it takes to self-host, platforms, approvals and hosted pricing. Plus the ones that are no longer maintained.
+seoTitle: "Open-source social media schedulers (2026)"
+seoDescription: "Postiz, Mixpost, BrightBean Studio, TryPost, Shoutrrr and Harbor compared on license, self-hosting, platforms, approvals and hosted pricing."
 author: Derek
 tags: [open source, self-hosting, comparison]
 ---

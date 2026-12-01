@@ -2,6 +2,8 @@
 title: "Metricool vs Hootsuite for agencies (2026): what 5 or 15 clients actually cost"
 date: 2026-11-04
 description: Metricool prices by number of brands, Hootsuite by number of people. For a small agency that's the difference between a few hundred dollars a year and several thousand. Here's the math, plus approvals, client reports, inboxes and the catches. Checked October 23, 2026.
+seoTitle: "Metricool vs Hootsuite for agencies (2026)"
+seoDescription: "Metricool prices by brand, Hootsuite by person. What 5 or 15 clients cost on each, plus approvals, client reports and inboxes. Checked October 23, 2026."
 author: Derek
 tags: [comparison, agencies, pricing]
 ---

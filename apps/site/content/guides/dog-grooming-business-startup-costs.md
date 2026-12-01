@@ -1,6 +1,8 @@
 ---
 title: How much does it cost to start a dog grooming business in 2026?
 description: An itemized budget for starting a dog grooming business at home, in a home salon or from a mobile trailer, with equipment and insurance prices checked in November 2026.
+seoTitle: "Dog grooming business startup costs in 2026"
+seoDescription: "An itemized budget for dog grooming at home, in a home salon or from a mobile trailer, with equipment and insurance prices checked November 2026."
 answer: A one-person dog grooming business can start for about $1,420 with a budget electric table, a dryer, clippers, shears, supplies and a month of insurance, grooming in a space you already have. A home salon with a hydraulic table, a stainless tub and an LLC costs about $4,500. A mobile grooming trailer setup is about $26,200, before a tow vehicle and generator.
 trade: dog-grooming
 kind: cost

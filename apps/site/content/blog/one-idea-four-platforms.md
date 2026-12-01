@@ -2,6 +2,8 @@
 title: "One idea, four platforms: rewriting a post for X, LinkedIn, Instagram and Threads"
 date: 2026-10-28
 description: The same post pasted everywhere underperforms everywhere. Here is one idea rewritten for X, LinkedIn, Instagram and Threads, with what changes on each platform and why.
+seoTitle: "One idea, four platforms: rewriting a post"
+seoDescription: "One idea rewritten for X, LinkedIn, Instagram and Threads, with what changes on each platform and why."
 author: Derek
 tags: [writing, repurposing, how-to]
 ---

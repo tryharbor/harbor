@@ -1,6 +1,7 @@
 ---
 title: How to start a home bakery business in 2026
 description: The steps to start selling baked goods from your home kitchen, with each state's cottage food rules, permit fees, sales caps and label wording, plus costs and prices.
+seoDescription: "How to start selling baked goods from home: each state's cottage food rules, permit fees, sales caps and label wording, plus costs and prices."
 answer: To start a home bakery, check your state's cottage food law (permits run from free in Florida, Texas and Michigan to $355 in Washington), choose baked goods that don't need refrigeration, take a food safety course ($15), label every item with the required home-kitchen statement and allergens, get liability insurance (from $299 a year), and sell direct to customers. You can start for about $343 with a mixer you already have.
 trade: home-bakery
 kind: start

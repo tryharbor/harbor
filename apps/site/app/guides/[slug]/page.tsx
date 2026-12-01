@@ -19,12 +19,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const g = getGuide((await params).slug);
   if (!g) return { title: 'Not found' };
+  const title = g.seoTitle ?? g.title;
+  const description = g.seoDescription ?? g.description;
   return {
-    title: g.title,
-    description: g.description,
+    title,
+    description,
     alternates: { canonical: `/guides/${g.slug}` },
-    openGraph: { type: 'article', title: g.title, description: g.description, url: `/guides/${g.slug}`, publishedTime: g.published, modifiedTime: g.updated },
-    twitter: { card: 'summary_large_image', title: g.title, description: g.description },
+    openGraph: { type: 'article', title, description, url: `/guides/${g.slug}`, publishedTime: g.published, modifiedTime: g.updated },
+    twitter: { card: 'summary_large_image', title, description },
   };
 }
 

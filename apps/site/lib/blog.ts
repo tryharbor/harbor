@@ -25,7 +25,9 @@ import { Marked } from 'marked';
  * pretends it's another day, for testing.
  */
 
-export type PostMeta = { slug: string; title: string; date: string; updated?: string; description: string; author: string; tags: string[] };
+export type PostMeta = { slug: string; title: string; date: string; updated?: string; description: string; author: string; tags: string[];
+  /** Shorter title and description for search results and shares (the page keeps the full ones). */
+  seoTitle?: string; seoDescription?: string };
 export type Post = PostMeta & { html: string; markdown: string; minutes: number; faq: { q: string; a: string }[] };
 
 const DIR = join(process.cwd(), 'content', 'blog');
@@ -100,6 +102,8 @@ function load(file: string): Post {
     date,
     ...(updated ? { updated } : {}),
     description: str(data.description, 'description', file),
+    ...(typeof data.seoTitle === 'string' && data.seoTitle ? { seoTitle: data.seoTitle } : {}),
+    ...(typeof data.seoDescription === 'string' && data.seoDescription ? { seoDescription: data.seoDescription } : {}),
     author: str(data.author, 'author', file),
     tags: list(data.tags),
     html,

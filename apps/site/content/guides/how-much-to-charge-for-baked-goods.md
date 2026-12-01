@@ -1,6 +1,7 @@
 ---
 title: How much to charge for cakes, cookies and baked goods in 2026
 description: How to price home-baked cakes, cookies and bread from ingredient costs, packaging and your time, with current ingredient prices and wedding cake rates.
+seoTitle: "How much to charge for baked goods in 2026"
 answer: Price baked goods from ingredients, packaging, your time and card fees. With October 2026 ingredient prices (BLS), a dozen decorated sugar cookies costs about $6 in ingredients and packaging, so with two hours of work at $30 an hour it needs about $68. Couples paid an average of $540 for a wedding cake (The Knot, 2026).
 trade: home-bakery
 kind: price

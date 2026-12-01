@@ -1,6 +1,8 @@
 ---
 title: How much does it cost to start a photography business in 2026?
 description: An itemized budget for starting a portrait, family or event photography business at three levels, with camera, lens, software and insurance prices checked in November 2026.
+seoTitle: "Photography business startup costs in 2026"
+seoDescription: "An itemized budget for a portrait, family or event photography business, with camera, lens, software and insurance prices checked November 2026."
 answer: A one-person photography business can start for about $1,135 with an entry camera, a 50mm lens, memory cards, editing software, backup and a month of insurance. A typical full-frame setup with a 24–70mm lens, a flash, PPA membership and an LLC is about $4,860. A wedding-ready kit with a backup body and a 70–200mm lens is about $9,730.
 trade: photography
 kind: cost

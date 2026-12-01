@@ -83,18 +83,18 @@ Usually not for mowing, trimming and edging. You do need a state certification t
 
 ## Sources
 
-- TimeCutter 42" (77404) and Recycler 22" Personal Pace (21465), Toro. toro.com, prices seen November 17, 2026.
-- Commercial 21 X-Series and Lazer Z E-Series 60", Exmark. exmark.com, prices seen November 17, 2026.
-- FS 91 R trimmer, FC 91 edger, Dynamic NRR 26 hearing protectors and Dynamic Plus Light glasses, Stihl USA. stihlusa.com, prices seen November 17, 2026.
-- Lawn care business insurance cost, Insureon. insureon.com, updated September 28, 2026.
-- Lawn care insurance cost, Next Insurance. nextinsurance.com, data updated October 2026.
-- Gasoline and diesel fuel update, U.S. Energy Information Administration. eia.gov, week of November 9, 2026.
-- Standard mileage rates, IRS. irs.gov.
-- Certification standards for pesticide applicators, U.S. EPA. epa.gov, updated March 6, 2026.
-- C-27 landscaping classification, and "Gardener or landscaper: what's the difference?", California Contractors State License Board. cslb.ca.gov.
-- LLC filing fees: Texas Secretary of State (Form 205); Florida Division of Corporations; New York Department of State.
-- Choose a business structure, U.S. Small Business Administration. sba.gov.
-- Business cards and yard signs, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Nextdoor Ads. business.nextdoor.com.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
+- [TimeCutter 42" (77404)](https://www.toro.com/en/product/77404) and [Recycler 22" Personal Pace (21465)](https://www.toro.com/en/product/21465), Toro. toro.com, prices seen November 17, 2026.
+- [Commercial 21 X-Series](https://www.exmark.com/mowers/walk-behind/commercial-21/commercial21-x-series/ecx180gka21000) and [Lazer Z E-Series 60"](https://www.exmark.com/mowers/zero-turn/lazer-z/lazerz-e-series/lre801gka604a3), Exmark. exmark.com, prices seen November 17, 2026.
+- [FS 91 R trimmer](https://www.stihlusa.com/en/p/brushcutters-grass-trimmers-clearing-saws-fs-91-gasoline-grass-trimmer-1027237), [FC 91 edger](https://www.stihlusa.com/en/p/edgers-fc-91-1043001), [Dynamic NRR 26 hearing protectors](https://www.stihlusa.com/en/ap/dynamic-nrr-26-hearing-protectors-1027808) and [Dynamic Plus Light glasses](https://www.stihlusa.com/en/ap/dynamic-plus-light-glasses-1027096), Stihl USA. stihlusa.com, prices seen November 17, 2026.
+- [Lawn care business insurance cost](https://www.insureon.com/landscaping-business-insurance/lawn-care/cost), Insureon. insureon.com, updated September 28, 2026.
+- [Lawn care insurance cost](https://www.nextinsurance.com/business/lawn-care-insurance/cost/), Next Insurance. nextinsurance.com, data updated October 2026.
+- [Gasoline and diesel fuel update](https://www.eia.gov/petroleum/gasdiesel/), U.S. Energy Information Administration. eia.gov, week of November 9, 2026.
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov.
+- [Certification standards for pesticide applicators](https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators), U.S. EPA. epa.gov, updated March 6, 2026.
+- [C-27 landscaping classification](https://www.cslb.ca.gov/About_us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C27), and "[Gardener or landscaper: what's the difference?](https://www.cslb.ca.gov/Resources/Consumer%20Education/GardenerOrLandscaperWhatsTheDifference.pdf)", California Contractors State License Board. cslb.ca.gov.
+- LLC filing fees: [Texas Secretary of State (Form 205)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State](https://dos.ny.gov/forming-limited-liability-company-new-york).
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), U.S. Small Business Administration. sba.gov.
+- [Business cards](https://www.vistaprint.com/business-cards) and [yard signs](https://www.vistaprint.com/signs-posters/yard-signs), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Nextdoor Ads](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad). business.nextdoor.com.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.

@@ -74,12 +74,12 @@ Only in states that allow wholesale, like New York, North Carolina and Georgia, 
 
 ## Sources
 
-- Manage your service areas (removing your address, up to 20 areas), Google Business Profile Help. support.google.com.
-- What to know about selling at a farmers market, Mississippi State University Extension. extension.msstate.edu.
-- How to sell cottage foods at farmers markets safely, University of Minnesota Extension. extension.umn.edu, May 2, 2025.
-- 2026 applicant FAQs, Ann Arbor Farmers Market, City of Ann Arbor. a2gov.org.
-- Cottage food, Michigan Department of Agriculture and Rural Development (michigan.gov/mdard); cottage food FAQ, New Jersey Department of Health (nj.gov/health).
-- Wholesale rules: New York State Department of Agriculture and Markets; North Carolina Department of Agriculture and Consumer Services; Georgia Department of Agriculture (HB 398 FAQ); Ohio Department of Agriculture; California Department of Public Health; Texas Department of State Health Services; Florida Statutes §500.80; Pennsylvania Department of Agriculture; Washington State Department of Agriculture.
-- Guidelines for representing your business (business name), Google Business Profile Help. support.google.com.
-- Tips to get more reviews, Google Business Profile Help. support.google.com.
-- Incentivized or biased reviews, Google Maps contribution policy. support.google.com.
+- [Manage your service areas](https://support.google.com/business/answer/9157481) (removing your address, up to 20 areas), Google Business Profile Help. support.google.com.
+- [What to know about selling at a farmers market](https://extension.msstate.edu/blogs/extension-for-real-life/what-know-about-selling-farmers-market), Mississippi State University Extension. extension.msstate.edu.
+- [How to sell cottage foods at farmers markets safely](https://extension.umn.edu/about/our-stories/news/cottage-food-connection/how-to-sell-cottage-foods-at-farmers-markets-safely), University of Minnesota Extension. extension.umn.edu, May 2, 2025.
+- [2026 applicant FAQs](https://www.a2gov.org/media/a5mk2fjo/2026-applicant-faqs.pdf), Ann Arbor Farmers Market, City of Ann Arbor. a2gov.org.
+- [Cottage food](https://www.michigan.gov/mdard/food-dairy/cottage-food), Michigan Department of Agriculture and Rural Development (michigan.gov/mdard); [cottage food FAQ](https://www.nj.gov/health/cottagefood/rules-resources/faq/), New Jersey Department of Health (nj.gov/health).
+- Wholesale rules: [New York State Department of Agriculture and Markets](https://agriculture.ny.gov/food-safety/home-processing); [North Carolina Department of Agriculture and Consumer Services](https://www.ncagr.gov/divisions/food-drug-protection/food-program/food-drug-food-program-home-processor); [Georgia Department of Agriculture (HB 398 FAQ)](https://agr.ga.gov/sites/default/files/documents/assets/Cottage-Food-Update-HB398-Frequently-Asked-Questions.pdf); [Ohio Department of Agriculture](https://agri.ohio.gov/divisions/food-safety/resources/cottage-food); [California Department of Public Health](https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/CottageFoodOperations.aspx); [Texas Department of State Health Services](https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/texas-cottage-food-production); [Florida Statutes §500.80](https://www.flsenate.gov/Laws/Statutes/2026/500.80); [Pennsylvania Department of Agriculture](https://www.pa.gov/services/pda/apply-for-or-renew-a-limited-food-establishment-registration); [Washington State Department of Agriculture](https://agr.wa.gov/cottagefood).
+- [Guidelines for representing your business](https://support.google.com/business/answer/3038177) (business name), Google Business Profile Help. support.google.com.
+- [Tips to get more reviews](https://support.google.com/business/answer/3474122), Google Business Profile Help. support.google.com.
+- [Incentivized or biased reviews](https://support.google.com/contributionpolicy/answer/7400114), Google Maps contribution policy. support.google.com.

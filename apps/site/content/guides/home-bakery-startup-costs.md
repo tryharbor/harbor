@@ -106,16 +106,16 @@ It protects you if a customer gets sick or has an allergic reaction. FLIP's bake
 
 ## Sources
 
-- Artisan 5-qt tilt-head and 7-qt bowl-lift stand mixers, KitchenAid. kitchenaid.com, prices seen November 17, 2026.
-- Cake pans, sheet pans, scale, cooling racks, turntables, piping tips and bags, and cookie, cake and cupcake boxes, WebstaurantStore. webstaurantstore.com, prices seen November 17, 2026.
-- Rectangle labels, Sticker Mule. stickermule.com, prices seen November 17, 2026.
-- Average price data (flour, sugar, eggs, butter), U.S. city average, U.S. Bureau of Labor Statistics. bls.gov, October 2026 and November 2025.
-- ServSafe Food Handler online course and assessment. servsafe.com, price seen November 17, 2026.
-- 2024 Cottage Food Guide (food protection manager training cost), Illinois Department of Public Health and University of Illinois Extension.
-- Cottage food permit fees: Pennsylvania Department of Agriculture; Illinois Department of Public Health; New Jersey Department of Health; Washington State Department of Agriculture; New York State Department of Agriculture and Markets; Florida Department of Agriculture and Consumer Services; Texas Department of State Health Services; Georgia Department of Agriculture; Michigan Department of Agriculture and Rural Development; California Department of Public Health.
-- Baked goods insurance, Food Liability Insurance Program. fliprogram.com, seen November 17, 2026.
-- Cake and cookie bakers insurance cost, Insureon. insureon.com, updated September 14, 2026.
-- 2026 applicant FAQs, Ann Arbor Farmers Market, City of Ann Arbor. a2gov.org.
-- Business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
+- [Artisan 5-qt tilt-head](https://www.kitchenaid.com/countertop-appliances/stand-mixers/tilt-head-stand-mixers/p.artisan-series-5-quart-tilt-head-stand-mixer.KSM150PSWH.html) and [7-qt bowl-lift stand mixers](https://www.kitchenaid.com/countertop-appliances/stand-mixers/bowl-lift-stand-mixers/p.kitchenaid-7-quart-bowl-lift-stand-mixer.KSM70SKXXWH.html), KitchenAid. kitchenaid.com, prices seen November 17, 2026.
+- [Cake pans](https://www.webstaurantstore.com/10375/cake-pans.html), [sheet pans](https://www.webstaurantstore.com/2423/bun-sheet-pans.html), [scale](https://www.webstaurantstore.com/51285/portion-control-scales.html), [cooling racks](https://www.webstaurantstore.com/3065/cooling-racks.html), [turntables](https://www.webstaurantstore.com/2443/cake-decorating-stands.html), [piping tips and bags](https://www.webstaurantstore.com/54643/piping-tips-pastry-bags-and-accessories.html), and [cookie, cake and cupcake boxes](https://www.webstaurantstore.com/353/cake-boxes-and-bakery-boxes.html), WebstaurantStore. webstaurantstore.com, prices seen November 17, 2026.
+- [Rectangle labels](https://www.stickermule.com/products/rectangle-labels), Sticker Mule. stickermule.com, prices seen November 17, 2026.
+- Average price data ([flour](https://data.bls.gov/timeseries/APU0000701111), [sugar](https://data.bls.gov/timeseries/APU0000715211), [eggs](https://data.bls.gov/timeseries/APU0000708111), [butter](https://data.bls.gov/timeseries/APU0000FS1101)), U.S. city average, U.S. Bureau of Labor Statistics. bls.gov, October 2026 and November 2025.
+- [ServSafe Food Handler online course and assessment](https://www.servsafe.com/access/SS/Catalog/ProductDetail/SSECT6). servsafe.com, price seen November 17, 2026.
+- [2024 Cottage Food Guide](https://extension.illinois.edu/media/8516/download) (food protection manager training cost), Illinois Department of Public Health and University of Illinois Extension.
+- Cottage food permit fees: [Pennsylvania Department of Agriculture](https://www.pa.gov/services/pda/apply-for-or-renew-a-limited-food-establishment-registration); [Illinois Department of Public Health](https://dph.illinois.gov/topics-services/food-safety/cottage-food.html); [New Jersey Department of Health](https://www.nj.gov/health/cottagefood/); [Washington State Department of Agriculture](https://agr.wa.gov/cottagefood); [New York State Department of Agriculture and Markets](https://agriculture.ny.gov/food-safety/home-processing); [Florida Department of Agriculture and Consumer Services](https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Cottage-Foods); [Texas Department of State Health Services](https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/texas-cottage-food-production); [Georgia Department of Agriculture](https://agr.georgia.gov/cottage-food); [Michigan Department of Agriculture and Rural Development](https://www.michigan.gov/mdard/food-dairy/cottage-food); [California Department of Public Health](https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/CottageFoodOperations.aspx).
+- [Baked goods insurance](https://www.fliprogram.com/baked-goods-insurance), Food Liability Insurance Program. fliprogram.com, seen November 17, 2026.
+- [Cake and cookie bakers insurance cost](https://www.insureon.com/food-business-insurance/cake-cookie-bakers/cost), Insureon. insureon.com, updated September 14, 2026.
+- [2026 applicant FAQs](https://www.a2gov.org/media/a5mk2fjo/2026-applicant-faqs.pdf), Ann Arbor Farmers Market, City of Ann Arbor. a2gov.org.
+- [Business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.

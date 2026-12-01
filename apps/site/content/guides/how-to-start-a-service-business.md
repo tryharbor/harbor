@@ -138,16 +138,16 @@ Of the five priced here, a home bakery (about $343 with a mixer you already have
 
 ## Sources
 
-- Choose a business structure, U.S. Small Business Administration. sba.gov.
-- Get an employer identification number, IRS. irs.gov, reviewed October 16, 2026.
-- LLC filing fees: Texas Secretary of State (Form 205); Florida Division of Corporations; New York Department of State.
-- Certification standards for pesticide applicators, U.S. EPA. epa.gov, updated March 6, 2026.
-- C-27 landscaping classification, and "Gardener or landscaper: what's the difference?", California Contractors State License Board. cslb.ca.gov.
-- Insurance costs: Insureon (house cleaners, updated September 1, 2026; lawn care, updated September 28, 2026; groomers, updated July 10–11, 2025; photography, updated February 24, 2026; cake and cookie bakers, updated September 14, 2026); Food Liability Insurance Program (fliprogram.com); Simply Business (janitorial, modified October 28, 2026); Next Insurance (lawn care, data updated October 2026).
-- House cleaning prices, Thumbtack (thumbtack.com, updated October 20, 2026); lawn mowing prices, LawnStarter (lawnstarter.com, updated November 4, 2026); dog grooming and photographer prices, Thumbtack (updated October 28, 2026).
-- Standard mileage rates, IRS. irs.gov.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax (irs.gov, reviewed October 30, 2026) and estimated taxes FAQ (irs.gov, updated October 2, 2026), IRS.
-- Manage your service areas, Google Business Profile Help. support.google.com.
-- Advertise with Nextdoor. business.nextdoor.com.
-- Startup budgets: Harbor's itemized cleaning, lawn care, dog grooming, photography and home bakery cost guides, with prices seen November 17, 2026.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), U.S. Small Business Administration. sba.gov.
+- [Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS. irs.gov, reviewed October 16, 2026.
+- LLC filing fees: [Texas Secretary of State (Form 205)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State](https://dos.ny.gov/forming-limited-liability-company-new-york).
+- [Certification standards for pesticide applicators](https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators), U.S. EPA. epa.gov, updated March 6, 2026.
+- [C-27 landscaping classification](https://www.cslb.ca.gov/About_us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C27), and "[Gardener or landscaper: what's the difference?](https://www.cslb.ca.gov/Resources/Consumer%20Education/GardenerOrLandscaperWhatsTheDifference.pdf)", California Contractors State License Board. cslb.ca.gov.
+- Insurance costs: Insureon ([house cleaners, updated September 1, 2026](https://www.insureon.com/cleaning-business-insurance/house-cleaners/cost); [lawn care, updated September 28, 2026](https://www.insureon.com/landscaping-business-insurance/lawn-care/cost); [groomers, updated July 10–11, 2025](https://www.insureon.com/pet-care-business-insurance/groomers/cost); [photography, updated February 24, 2026](https://www.insureon.com/photography-video-business-insurance/photographers/cost); [cake and cookie bakers, updated September 14, 2026](https://www.insureon.com/food-business-insurance/cake-cookie-bakers/cost)); [Food Liability Insurance Program](https://www.fliprogram.com/) (fliprogram.com); [Simply Business (janitorial](https://www.simplybusiness.com/business-insurance/janitorial-insurance/cost/), modified October 28, 2026); [Next Insurance (lawn care](https://www.nextinsurance.com/business/lawn-care-insurance/cost/), data updated October 2026).
+- [House cleaning prices](https://www.thumbtack.com/p/house-cleaning-prices), Thumbtack (thumbtack.com, updated October 20, 2026); [lawn mowing prices](https://www.lawnstarter.com/blog/cost/lawn-mowing-price/), LawnStarter (lawnstarter.com, updated November 4, 2026); [dog grooming](https://www.thumbtack.com/p/dog-grooming-prices) and [photographer prices](https://www.thumbtack.com/p/photographer-prices), Thumbtack (updated October 28, 2026).
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) (irs.gov, reviewed October 30, 2026) and [estimated taxes FAQ](https://www.irs.gov/faqs/estimated-tax) (irs.gov, updated October 2, 2026), IRS.
+- [Manage your service areas](https://support.google.com/business/answer/9157481), Google Business Profile Help. support.google.com.
+- [Advertise with Nextdoor](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad). business.nextdoor.com.
+- Startup budgets: Harbor's itemized [cleaning](/guides/cleaning-business-startup-costs), [lawn care](/guides/lawn-care-business-startup-costs), [dog grooming](/guides/dog-grooming-business-startup-costs), [photography](/guides/photography-business-startup-costs) and [home bakery](/guides/home-bakery-startup-costs) cost guides, with prices seen November 17, 2026.

@@ -109,25 +109,25 @@ Homes are a good place to start: you can win them through referrals and local se
 
 ## Sources
 
-- House cleaning prices, Thumbtack. thumbtack.com, updated October 20, 2026.
-- Choose a business structure, U.S. Small Business Administration. sba.gov.
-- Sole proprietorships, IRS (irs.gov, reviewed June 28, 2026); get an EIN, IRS (irs.gov, reviewed October 16, 2026).
-- Apply for licenses and permits, U.S. Small Business Administration. sba.gov.
-- Janitorial registration, California Labor Commissioner.
-- LLC filing fees: Texas Secretary of State Form 205 (rev. 09/26); Florida Division of Corporations; New York Department of State fee schedules.
-- Cleaning business insurance cost: Insureon (updated September 1, 2026) and Simply Business (modified October 28, 2026).
-- Janitorial bonds: Insureon; SuretyBonds.com.
-- Supplies: Uline product pages, prices seen November 17, 2026; Sanitaire SC888N at Quill, seen November 17, 2026.
-- Payment fees: Stripe (stripe.com/pricing); Square (squareup.com).
-- Self-employment tax (irs.gov, reviewed October 30, 2026) and estimated taxes FAQ (irs.gov, updated October 2, 2026), IRS.
-- Manage your service areas, Google Business Profile Help. support.google.com.
-- Cleaning services (Pub. 94-111, 10/2006), Texas Comptroller. comptroller.texas.gov.
-- Hiring household help (updated August 10, 2026) and TSB-M-91(4)S, New York Department of Taxation and Finance. tax.ny.gov.
-- Information release ST 2002-04 (building maintenance and janitorial), Ohio Department of Taxation, updated September 2015. tax.ohio.gov.
-- Cleaning businesses, Pennsylvania Business One-Stop Hub, revised April 4, 2025. hub.business.pa.gov.
-- Taxable services, Iowa Department of Revenue. revenue.iowa.gov.
-- Independent contractor (self-employed) or employee?, IRS. irs.gov, reviewed May 19, 2026.
-- Publication 15 (2026), Employer's Tax Guide (Form 1099-NEC threshold), IRS. irs.gov.
-- Workers' compensation insurance, National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
-- Publication 583, Starting a business and keeping records, IRS (12/2024); open a business bank account, SBA. irs.gov; sba.gov.
-- How long should I keep records?, IRS. irs.gov, reviewed June 30, 2026.
+- [House cleaning prices](https://www.thumbtack.com/p/house-cleaning-prices), Thumbtack. thumbtack.com, updated October 20, 2026.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), U.S. Small Business Administration. sba.gov.
+- [Sole proprietorships](https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships), IRS (irs.gov, reviewed June 28, 2026); [get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS (irs.gov, reviewed October 16, 2026).
+- [Apply for licenses and permits](https://www.sba.gov/counseling/launch-your-business/#licenses-permits), U.S. Small Business Administration. sba.gov.
+- [Janitorial registration](https://www.dir.ca.gov/dlse/Janitorial_Providers_Contractors.html), California Labor Commissioner.
+- LLC filing fees: [Texas Secretary of State Form 205 (rev. 09/26)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/); [New York Department of State fee schedules](https://dos.ny.gov/fee-schedules).
+- Cleaning business insurance cost: [Insureon](https://www.insureon.com/cleaning-business-insurance/cost) (updated September 1, 2026) and [Simply Business](https://www.simplybusiness.com/business-insurance/cleaning-business-insurance/cost/) (modified October 28, 2026).
+- Janitorial bonds: [Insureon](https://www.insureon.com/cleaning-business-insurance/janitorial-bonds); [SuretyBonds.com](https://www.suretybonds.com/commercial/janitorial-service-bonds).
+- Supplies: [Uline product pages](https://www.uline.com/), prices seen November 17, 2026; [Sanitaire SC888N at Quill](https://www.quill.com/sanitaire-tradition-commercial-corded-upright-vacuum-red-sc888n/cbs/55435792.html), seen November 17, 2026.
+- Payment fees: [Stripe](https://stripe.com/pricing) (stripe.com/pricing); [Square](https://squareup.com/us/en/pricing) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) (irs.gov, reviewed October 30, 2026) and [estimated taxes FAQ](https://www.irs.gov/faqs/estimated-tax) (irs.gov, updated October 2, 2026), IRS.
+- [Manage your service areas](https://support.google.com/business/answer/9157481), Google Business Profile Help. support.google.com.
+- [Cleaning services (Pub. 94-111, 10/2006)](https://comptroller.texas.gov/taxes/publications/94-111.php), Texas Comptroller. comptroller.texas.gov.
+- [Hiring household help (updated August 10, 2026)](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/mu/hiring_household_help.htm) and [TSB-M-91(4)S](https://www.tax.ny.gov/pdf/memos/sales/m91_4s.pdf), New York Department of Taxation and Finance. tax.ny.gov.
+- [Information release ST 2002-04 (building maintenance and janitorial)](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/sales_and_use/information_releases/ST2002-0409-09-2015SUTInformationRelease.pdf), Ohio Department of Taxation, updated September 2015. tax.ohio.gov.
+- [Cleaning businesses](https://hub.business.pa.gov/Home/HelpCenterDetail/CleaningBusinesses), Pennsylvania Business One-Stop Hub, revised April 4, 2025. hub.business.pa.gov.
+- [Taxable services](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowa-sales-and-use-tax-taxable-services), Iowa Department of Revenue. revenue.iowa.gov.
+- [Independent contractor (self-employed) or employee?](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee), IRS. irs.gov, reviewed May 19, 2026.
+- [Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15) (Form 1099-NEC threshold), IRS. irs.gov.
+- [Workers' compensation insurance](https://content.naic.org/insurance-topics/workers'-compensation-insurance), National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
+- [Publication 583, Starting a business and keeping records](https://www.irs.gov/publications/p583), IRS (12/2024); [open a business bank account](https://www.sba.gov/counseling/launch-your-business/#bank-account), SBA. irs.gov; sba.gov.
+- [How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records), IRS. irs.gov, reviewed June 30, 2026.

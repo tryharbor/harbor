@@ -76,11 +76,11 @@ Mostly through referrals, local search and partners like venues and planners. PP
 
 ## Sources
 
-- Finding new photography clients: 7 tips and strategies, Professional Photographers of America. ppa.com, June 23, 2025.
-- Copyright FAQs (model and property releases), Professional Photographers of America. ppa.com.
-- Business Profile guidelines (service-area businesses, receiving customers during stated hours), Google Business Profile Help. support.google.com.
-- Advertise with Nextdoor ("for less than $5/day"). business.nextdoor.com.
-- Business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Guidelines for representing your business (business name), Google Business Profile Help. support.google.com.
-- Tips to get more reviews, Google Business Profile Help. support.google.com.
-- Incentivized or biased reviews, Google Maps contribution policy. support.google.com.
+- [Finding new photography clients: 7 tips and strategies](https://www.ppa.com/articles/finding-new-photography-clients-7-tips-and-strategies), Professional Photographers of America. ppa.com, June 23, 2025.
+- [Copyright FAQs](https://www.ppa.com/benefits/copyright-advocacy/copyright-resources/copyright-faqs) (model and property releases), Professional Photographers of America. ppa.com.
+- [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en) (service-area businesses, receiving customers during stated hours), Google Business Profile Help. support.google.com.
+- [Advertise with Nextdoor](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad) ("for less than $5/day"). business.nextdoor.com.
+- [Business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Guidelines for representing your business](https://support.google.com/business/answer/3038177) (business name), Google Business Profile Help. support.google.com.
+- [Tips to get more reviews](https://support.google.com/business/answer/3474122), Google Business Profile Help. support.google.com.
+- [Incentivized or biased reviews](https://support.google.com/contributionpolicy/answer/7400114), Google Maps contribution policy. support.google.com.

@@ -69,10 +69,10 @@ It depends on the coat. Booking each client's next visit before they leave, at t
 
 ## Sources
 
-- Manage your service areas (removing your address, showing both an address and a service area), Google Business Profile Help. support.google.com.
-- Marketing your grooming business (vets, pet stores, referral rewards, nail trims at events, vehicle signs), Kathy Hosler, Groomer to Groomer. groomertogroomer.com, July 30, 2015.
-- Advertise with Nextdoor ("for less than $5/day"). business.nextdoor.com.
-- Business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Guidelines for representing your business (business name), Google Business Profile Help. support.google.com.
-- Tips to get more reviews, Google Business Profile Help. support.google.com.
-- Incentivized or biased reviews, Google Maps contribution policy. support.google.com.
+- [Manage your service areas](https://support.google.com/business/answer/9157481) (removing your address, showing both an address and a service area), Google Business Profile Help. support.google.com.
+- [Marketing your grooming business](https://www.groomertogroomer.com/low-cost-and-no-cost-advertising-ideas/) (vets, pet stores, referral rewards, nail trims at events, vehicle signs), Kathy Hosler, Groomer to Groomer. groomertogroomer.com, July 30, 2015.
+- [Advertise with Nextdoor](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad) ("for less than $5/day"). business.nextdoor.com.
+- [Business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Guidelines for representing your business](https://support.google.com/business/answer/3038177) (business name), Google Business Profile Help. support.google.com.
+- [Tips to get more reviews](https://support.google.com/business/answer/3474122), Google Business Profile Help. support.google.com.
+- [Incentivized or biased reviews](https://support.google.com/contributionpolicy/answer/7400114), Google Maps contribution policy. support.google.com.

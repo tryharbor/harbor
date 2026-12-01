@@ -78,9 +78,9 @@ Stripe charges 2.9% + 30¢ online and 2.7% + 5¢ in person. Square's free plan c
 
 ## Sources
 
-- Dog grooming prices, Thumbtack. thumbtack.com, updated October 28, 2026.
-- Pet grooming prices by dog size, Rover. rover.com, seen November 17, 2026.
-- Animal care and service workers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov, modified September 14, 2026 (median pay, May 2025).
-- Standard mileage rates, IRS. irs.gov, updated July 28, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Taxable grooming: Texas Comptroller (Pub. 96-259, 01/2026); Pennsylvania Business One-Stop Hub (animal groomers, revised May 7, 2026); Iowa Department of Revenue (taxable services).
+- [Dog grooming prices](https://www.thumbtack.com/p/dog-grooming-prices), Thumbtack. thumbtack.com, updated October 28, 2026.
+- [Pet grooming prices by dog size](https://www.rover.com/pet-grooming/), Rover. rover.com, seen November 17, 2026.
+- [Animal care and service workers](https://www.bls.gov/ooh/personal-care-and-service/animal-care-and-service-workers.htm), Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov, modified September 14, 2026 (median pay, May 2025).
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov, updated July 28, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- Taxable grooming: [Texas Comptroller (Pub. 96-259, 01/2026)](https://comptroller.texas.gov/taxes/publications/96-259.php); [Pennsylvania Business One-Stop Hub (animal groomers, revised May 7, 2026)](https://hub.business.pa.gov/Home/HelpCenterDetail/AnimalGroomers); [Iowa Department of Revenue (taxable services)](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowa-sales-and-use-tax-taxable-services).

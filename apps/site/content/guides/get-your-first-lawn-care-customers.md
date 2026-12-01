@@ -70,11 +70,11 @@ Not for the first few lawns. Once people start searching for your business name,
 
 ## Sources
 
-- Manage your service areas (hiding your address, up to 20 areas, no radius, about 2 hours' drive), Google Business Profile Help. support.google.com.
-- Route density: practices to avoid (cold door-knocking, cold calling, blanket discounts, referral credits), National Association of Landscape Professionals. blog.landscapeprofessionals.org, August 3, 2021.
-- Advertise with Nextdoor ("for less than $5/day", 30 days billed upfront, neighborhood targeting). business.nextdoor.com.
-- Yard signs and business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Grounds maintenance workers (seasonal work, snow removal in winter), Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov.
-- Guidelines for representing your business (business name), Google Business Profile Help. support.google.com.
-- Tips to get more reviews, Google Business Profile Help. support.google.com.
-- Incentivized or biased reviews, Google Maps contribution policy. support.google.com.
+- [Manage your service areas](https://support.google.com/business/answer/9157481) (hiding your address, up to 20 areas, no radius, about 2 hours' drive), Google Business Profile Help. support.google.com.
+- [Route density: practices to avoid](https://blog.landscapeprofessionals.org/route-density-practices-to-avoid/) (cold door-knocking, cold calling, blanket discounts, referral credits), National Association of Landscape Professionals. blog.landscapeprofessionals.org, August 3, 2021.
+- [Advertise with Nextdoor](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad) ("for less than $5/day", 30 days billed upfront, neighborhood targeting). business.nextdoor.com.
+- [Yard signs](https://www.vistaprint.com/signs-posters/yard-signs) and [business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Grounds maintenance workers (seasonal work, snow removal in winter)](https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm), Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov.
+- [Guidelines for representing your business](https://support.google.com/business/answer/3038177) (business name), Google Business Profile Help. support.google.com.
+- [Tips to get more reviews](https://support.google.com/business/answer/3474122), Google Business Profile Help. support.google.com.
+- [Incentivized or biased reviews](https://support.google.com/contributionpolicy/answer/7400114), Google Maps contribution policy. support.google.com.

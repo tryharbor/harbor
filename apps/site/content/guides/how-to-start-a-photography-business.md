@@ -112,22 +112,22 @@ The median pay for photographers was $44,660 a year, or $21.47 an hour, in May 2
 
 ## Sources
 
-- Photographers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov, modified August 27, 2026.
-- Photographer prices, Thumbtack. thumbtack.com, updated October 28, 2026.
-- Average wedding cost (2026 Real Weddings Study), The Knot. theknot.com, updated June 24, 2026.
-- Canon USA store (EOS R50, EOS R8, RF 50mm F1.8, RF 24–70mm F2.8L). usa.canon.com, prices seen November 17, 2026.
-- Photography plans, Adobe (adobe.com); pricing: Pixieset, Pic-Time, ShootProof, Backblaze. Seen November 17, 2026.
-- Photography and video business insurance cost, Insureon. insureon.com, updated February 24, 2026.
-- Join PPA (membership levels and insurance benefits), and copyright FAQs (ownership, model releases, employees), Professional Photographers of America. ppa.com.
-- Contracts (member templates), Professional Photographers of America. ppa.com.
-- Circular 30, Works made for hire, U.S. Copyright Office (revised 08/2024); fees (copyright.gov) and the final rule on new fees from January 5, 2027 (Federal Register document 2026-23415).
-- Become a drone pilot (Part 107), Federal Aviation Administration. faa.gov, updated June 9, 2026.
-- Choose a business structure and apply for licenses and permits (zoning), U.S. Small Business Administration. sba.gov.
-- Get an EIN, IRS. irs.gov.
-- LLC filing fees: Texas Secretary of State (Form 205); Florida Division of Corporations; New York Department of State.
-- Photography sales tax: Texas Comptroller (Pub. 96-259, 01/2026); New York Department of Taxation and Finance (TSB-A-24(44)S, October 8, 2024); Pennsylvania Business One-Stop Hub (photography and videography businesses); Iowa Department of Revenue (photography and retouching services); Washington Department of Revenue (photography tax guide).
-- Independent contractor (self-employed) or employee?, IRS. irs.gov, reviewed May 19, 2026.
-- Publication 15 (2026), Employer's Tax Guide (Form 1099-NEC threshold), IRS. irs.gov.
-- Workers' compensation insurance, National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
-- Publication 583, Starting a business and keeping records, IRS (12/2024); open a business bank account, SBA. irs.gov; sba.gov.
-- How long should I keep records?, IRS. irs.gov, reviewed June 30, 2026.
+- [Photographers, Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/photographers.htm), U.S. Bureau of Labor Statistics. bls.gov, modified August 27, 2026.
+- [Photographer prices](https://www.thumbtack.com/p/photographer-prices), Thumbtack. thumbtack.com, updated October 28, 2026.
+- [Average wedding cost (2026 Real Weddings Study)](https://www.theknot.com/content/average-wedding-cost), The Knot. theknot.com, updated June 24, 2026.
+- Canon USA store ([EOS R50](https://www.usa.canon.com/shop/p/eos-r50), [EOS R8](https://www.usa.canon.com/shop/p/eos-r8), [RF 50mm F1.8](https://www.usa.canon.com/shop/p/rf50mm-f1-8-stm), [RF 24–70mm F2.8L](https://www.usa.canon.com/shop/p/rf24-70mm-f2-8l-is-usm)). usa.canon.com, prices seen November 17, 2026.
+- [Photography plans](https://www.adobe.com/creativecloud/photography/compare-plans.html), Adobe (adobe.com); pricing: [Pixieset](https://pixieset.com/pricing/), [Pic-Time](https://www.pic-time.com/pricing/client-delivery-suite), [ShootProof](https://www.shootproof.com/plans/), [Backblaze](https://www.backblaze.com/cloud-storage/pricing). Seen November 17, 2026.
+- [Photography and video business insurance cost](https://www.insureon.com/photography-video-business-insurance/cost), Insureon. insureon.com, updated February 24, 2026.
+- [Join PPA](https://www.ppa.com/join-now) (membership levels and insurance benefits), and [copyright FAQs](https://www.ppa.com/benefits/copyright-advocacy/copyright-resources/copyright-faqs) (ownership, model releases, employees), Professional Photographers of America. ppa.com.
+- [Contracts](https://www.ppa.com/benefits/contracts) (member templates), Professional Photographers of America. ppa.com.
+- [Circular 30, Works made for hire](https://www.copyright.gov/circs/circ30.pdf), U.S. Copyright Office (revised 08/2024); [fees](https://www.copyright.gov/about/fees.html) (copyright.gov) and the final rule on new fees from January 5, 2027 ([Federal Register document 2026-23415](https://www.federalregister.gov/documents/2026/11/18/2026-23415/copyright-office-fees)).
+- [Become a drone pilot (Part 107)](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot), Federal Aviation Administration. faa.gov, updated June 9, 2026.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure) and [apply for licenses and permits](https://www.sba.gov/counseling/launch-your-business/#licenses-permits) (zoning), U.S. Small Business Administration. sba.gov.
+- [Get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS. irs.gov.
+- LLC filing fees: [Texas Secretary of State (Form 205)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State](https://dos.ny.gov/forming-limited-liability-company-new-york).
+- Photography sales tax: [Texas Comptroller (Pub. 96-259, 01/2026)](https://comptroller.texas.gov/taxes/publications/96-259.php); [New York Department of Taxation and Finance (TSB-A-24(44)S, October 8, 2024)](https://www.tax.ny.gov/pubs_and_bulls/advisory_opinions/sales/24-44s.htm); [Pennsylvania Business One-Stop Hub (photography and videography businesses)](https://hub.business.pa.gov/Home/HelpCenterDetail/PhotographyVideographyBusinesses); [Iowa Department of Revenue (photography and retouching services)](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/photography-and-retouching-services); [Washington Department of Revenue (photography tax guide)](https://dor.wa.gov/education/industry-guides/photography-tax-guide).
+- [Independent contractor (self-employed) or employee?](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee), IRS. irs.gov, reviewed May 19, 2026.
+- [Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15) (Form 1099-NEC threshold), IRS. irs.gov.
+- [Workers' compensation insurance](https://content.naic.org/insurance-topics/workers'-compensation-insurance), National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
+- [Publication 583, Starting a business and keeping records](https://www.irs.gov/publications/p583), IRS (12/2024); [open a business bank account](https://www.sba.gov/counseling/launch-your-business/#bank-account), SBA. irs.gov; sba.gov.
+- [How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records), IRS. irs.gov, reviewed June 30, 2026.

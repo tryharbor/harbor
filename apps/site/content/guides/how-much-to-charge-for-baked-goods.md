@@ -87,13 +87,13 @@ No. Customers pay for fresh, handmade baking, and your time costs the same where
 
 ## Sources
 
-- Average price data (flour, sugar, eggs, butter, chocolate chip cookies, white bread), U.S. city average, U.S. Bureau of Labor Statistics. bls.gov, October 2026 and November 2025.
-- Bakers, Occupational Outlook Handbook, BLS. bls.gov, modified October 29, 2026 (median pay, May 2025).
-- How much do wedding cakes cost?, The Knot. theknot.com, updated May 7, 2026.
-- What's the average cost of a wedding (Wedding Cost Index 2026), Zola. zola.com, updated March 6, 2026.
-- Wedding cake prices, Thumbtack. thumbtack.com, updated October 28, 2026.
-- Cookie boxes, WebstaurantStore (webstaurantstore.com); rectangle labels, Sticker Mule (stickermule.com). Prices seen November 17, 2026.
-- Pricing, Stripe. stripe.com/pricing.
-- Cottage food sales limits: Washington State Department of Agriculture; New Jersey Department of Health; Michigan Department of Agriculture and Rural Development; Texas Department of State Health Services.
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
-- Bakery items: Texas Comptroller (Pub. 96-280, 03/2024); 61 Pa. Code §60.7.
+- Average price data ([flour](https://data.bls.gov/timeseries/APU0000701111), [sugar](https://data.bls.gov/timeseries/APU0000715211), [eggs](https://data.bls.gov/timeseries/APU0000708111), [butter](https://data.bls.gov/timeseries/APU0000FS1101), [chocolate chip cookies](https://data.bls.gov/timeseries/APU0000702421), [white bread](https://data.bls.gov/timeseries/APU0000702111)), U.S. city average, U.S. Bureau of Labor Statistics. bls.gov, October 2026 and November 2025.
+- [Bakers](https://www.bls.gov/ooh/production/bakers.htm), Occupational Outlook Handbook, BLS. bls.gov, modified October 29, 2026 (median pay, May 2025).
+- [How much do wedding cakes cost?](https://www.theknot.com/content/how-much-do-wedding-cakes-cost), The Knot. theknot.com, updated May 7, 2026.
+- [What's the average cost of a wedding](https://www.zola.com/expert-advice/whats-the-average-cost-of-a-wedding) (Wedding Cost Index 2026), Zola. zola.com, updated March 6, 2026.
+- [Wedding cake prices](https://www.thumbtack.com/p/wedding-cake-prices), Thumbtack. thumbtack.com, updated October 28, 2026.
+- [Cookie boxes](https://www.webstaurantstore.com/69607/cookie-boxes.html), WebstaurantStore (webstaurantstore.com); [rectangle labels](https://www.stickermule.com/products/rectangle-labels), Sticker Mule (stickermule.com). Prices seen November 17, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing). stripe.com/pricing.
+- Cottage food sales limits: [Washington State Department of Agriculture](https://agr.wa.gov/cottagefood); [New Jersey Department of Health](https://www.nj.gov/health/cottagefood/rules-resources/faq/); [Michigan Department of Agriculture and Rural Development](https://www.michigan.gov/mdard/food-dairy/cottage-food); [Texas Department of State Health Services](https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/texas-cottage-food-production).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.
+- Bakery items: [Texas Comptroller (Pub. 96-280, 03/2024)](https://comptroller.texas.gov/taxes/publications/96-280.php); [61 Pa. Code §60.7](https://www.law.cornell.edu/regulations/pennsylvania/61-Pa-Code-SS-60-7).

@@ -124,24 +124,24 @@ Many states cap yearly sales: $35,000 in Washington, $50,000 in New Jersey and M
 
 ## Sources
 
-- Cottage food operations (updated September 18, 2026) and CFO requirements, California Department of Public Health (cdph.ca.gov); Health and Safety Code §113758 and §114365.2; cottage food license handout, UC Agriculture and Natural Resources and Plumas County, April 2026 (2026 sales limits).
-- Cottage foods (current rules and the 2027 update under HB26-1033), Colorado Department of Public Health and Environment. cdphe.colorado.gov.
-- Cottage foods, Florida Department of Agriculture and Consumer Services (fdacs.gov), and Florida Statutes §500.80 (2026).
-- Cottage food (and HB 398 FAQ), Georgia Department of Agriculture. agr.georgia.gov.
-- Cottage food, Illinois Department of Public Health (dph.illinois.gov); 2024 Cottage Food Guide, IDPH and University of Illinois Extension.
-- Cottage food, Michigan Department of Agriculture and Rural Development. michigan.gov/mdard.
-- Cottage food FAQ and rules (N.J.A.C. 8:24-11), New Jersey Department of Health. nj.gov/health.
-- Home processing, New York State Department of Agriculture and Markets. agriculture.ny.gov.
-- Home processor, North Carolina Department of Agriculture and Consumer Services. ncagr.gov.
-- Cottage food and home bakery, Ohio Department of Agriculture. agri.ohio.gov.
-- Limited food establishment, Pennsylvania Department of Agriculture. pa.gov.
-- Cottage food, Texas Department of State Health Services (dshs.texas.gov), and Senate Bill 541 (89th Legislature).
-- Cottage food, Washington State Department of Agriculture. agr.wa.gov.
-- Food allergies, U.S. Food and Drug Administration. fda.gov, content current as of March 11, 2026.
-- ServSafe Food Handler online course and assessment. servsafe.com, price seen November 17, 2026.
-- Baked goods insurance, Food Liability Insurance Program (fliprogram.com); cake and cookie bakers insurance cost, Insureon (insureon.com, updated September 14, 2026).
-- How much do wedding cakes cost?, The Knot. theknot.com, updated May 7, 2026.
-- Wedding cake prices, Thumbtack. thumbtack.com, updated October 28, 2026.
-- Bakers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov, modified October 29, 2026.
-- Choose a business structure, SBA (sba.gov); get an EIN, IRS (irs.gov); LLC filing fees: Texas Secretary of State, Florida Division of Corporations, New York Department of State.
-- Bakery items: Texas Comptroller (Pub. 96-280, 03/2024); California Department of Tax and Fee Administration (grocery stores guide); New York Department of Taxation and Finance (TB-ST-525); 61 Pa. Code §60.7.
+- [Cottage food operations](https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/CottageFoodOperations.aspx) (updated September 18, 2026) and [CFO requirements](https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/CFORequirements.aspx), California Department of Public Health (cdph.ca.gov); Health and Safety Code [§113758](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=113758.) and [§114365.2](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=114365.2.); [cottage food license handout](https://ucanr.edu/sites/default/files/2026-07/2026.04%20WEB%20VERSION%20-%20%20Cottage%20food%20license.pdf), UC Agriculture and Natural Resources and Plumas County, April 2026 (2026 sales limits).
+- [Cottage foods](https://cdphe.colorado.gov/dehs/cottage-foods) (current rules and [the 2027 update under HB26-1033](https://cdphe.colorado.gov/dehs/cf/2027-tamale-act/colorado-cottage-food-act-updates)), Colorado Department of Public Health and Environment. cdphe.colorado.gov.
+- [Cottage foods](https://www.fdacs.gov/Business-Services/Food/Food-Establishments/Cottage-Foods), Florida Department of Agriculture and Consumer Services (fdacs.gov), and [Florida Statutes §500.80](https://www.flsenate.gov/Laws/Statutes/2026/500.80) (2026).
+- [Cottage food](https://agr.georgia.gov/cottage-food) (and [HB 398 FAQ](https://www.agr.georgia.gov/sites/default/files/documents/assets/Cottage-Food-Update-HB398-Frequently-Asked-Questions.pdf)), Georgia Department of Agriculture. agr.georgia.gov.
+- [Cottage food](https://dph.illinois.gov/topics-services/food-safety/cottage-food.html), Illinois Department of Public Health (dph.illinois.gov); [2024 Cottage Food Guide](https://extension.illinois.edu/media/8516/download), IDPH and University of Illinois Extension.
+- [Cottage food](https://www.michigan.gov/mdard/food-dairy/cottage-food), Michigan Department of Agriculture and Rural Development. michigan.gov/mdard.
+- [Cottage food FAQ](https://www.nj.gov/health/cottagefood/rules-resources/faq/) and rules ([N.J.A.C. 8:24-11](https://www.nj.gov/health/cottagefood/rules-resources/rules/)), New Jersey Department of Health. nj.gov/health.
+- [Home processing](https://agriculture.ny.gov/food-safety/home-processing), New York State Department of Agriculture and Markets. agriculture.ny.gov.
+- [Home processor](https://www.ncagr.gov/divisions/food-drug-protection/food-program/food-drug-food-program-home-processor), North Carolina Department of Agriculture and Consumer Services. ncagr.gov.
+- [Cottage food](https://agri.ohio.gov/divisions/food-safety/resources/cottage-food) and [home bakery](https://agri.ohio.gov/divisions/food-safety/resources/home-bakery), Ohio Department of Agriculture. agri.ohio.gov.
+- [Limited food establishment](https://www.pa.gov/services/pda/apply-for-or-renew-a-limited-food-establishment-registration), Pennsylvania Department of Agriculture. pa.gov.
+- [Cottage food](https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/texas-cottage-food-production), Texas Department of State Health Services (dshs.texas.gov), and [Senate Bill 541](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB541) (89th Legislature).
+- [Cottage food](https://agr.wa.gov/cottagefood), Washington State Department of Agriculture. agr.wa.gov.
+- [Food allergies](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies), U.S. Food and Drug Administration. fda.gov, content current as of March 11, 2026.
+- [ServSafe Food Handler online course and assessment](https://www.servsafe.com/access/SS/Catalog/ProductDetail/SSECT6). servsafe.com, price seen November 17, 2026.
+- [Baked goods insurance](https://www.fliprogram.com/baked-goods-insurance), Food Liability Insurance Program (fliprogram.com); [cake and cookie bakers insurance cost](https://www.insureon.com/food-business-insurance/cake-cookie-bakers/cost), Insureon (insureon.com, updated September 14, 2026).
+- [How much do wedding cakes cost?](https://www.theknot.com/content/how-much-do-wedding-cakes-cost), The Knot. theknot.com, updated May 7, 2026.
+- [Wedding cake prices](https://www.thumbtack.com/p/wedding-cake-prices), Thumbtack. thumbtack.com, updated October 28, 2026.
+- [Bakers](https://www.bls.gov/ooh/production/bakers.htm), Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov, modified October 29, 2026.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), SBA (sba.gov); [get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS (irs.gov); LLC filing fees: [Texas Secretary of State](https://www.sos.state.tx.us/corp/forms/205_boc.pdf), [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/), [New York Department of State](https://dos.ny.gov/fee-schedules).
+- Bakery items: [Texas Comptroller (Pub. 96-280, 03/2024)](https://comptroller.texas.gov/taxes/publications/96-280.php); [California Department of Tax and Fee Administration (grocery stores guide)](https://cdtfa.ca.gov/industry/grocery-stores/); New York Department of Taxation and Finance ([TB-ST-525](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/listings_of_taxable_and_exempt_food.htm)); [61 Pa. Code §60.7](https://www.law.cornell.edu/regulations/pennsylvania/61-Pa-Code-SS-60-7).

@@ -82,13 +82,13 @@ Stripe charges 2.9% + 30¢ online and 2.7% + 5¢ in person. Square's free plan c
 
 ## Sources
 
-- House cleaning prices, Thumbtack. thumbtack.com, updated October 20, 2026.
-- Move-out cleaning cost, Angi. angi.com, updated October 14, 2026.
-- How much to charge for house cleaning, HomeGuide. homeguide.com, December 11, 2025.
-- Maids and housekeeping cleaners (37-2012), median wage 2025, BLS Occupational Employment and Wage Statistics via O*NET OnLine. onetonline.org.
-- 2026 standard mileage rate, IRS (IR-2025-128). irs.gov.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
-- Estimated taxes FAQ, IRS (irs.gov, updated October 2, 2026), and 2026 Form 1040-ES.
-- Taxable services: Texas Comptroller (Pub. 94-111); New York Department of Taxation and Finance; Ohio Department of Taxation (ST 2002-04); Pennsylvania Business One-Stop Hub; Iowa Department of Revenue.
-- Deep cleaning cost (add-ons), Care.com. care.com, updated August 10, 2026.
+- [House cleaning prices](https://www.thumbtack.com/p/house-cleaning-prices), Thumbtack. thumbtack.com, updated October 20, 2026.
+- [Move-out cleaning cost](https://www.angi.com/articles/how-much-cost-move-out-cleaning.htm), Angi. angi.com, updated October 14, 2026.
+- [How much to charge for house cleaning](https://homeguide.com/articles/how-much-to-charge-for-house-cleaning), HomeGuide. homeguide.com, December 11, 2025.
+- [Maids and housekeeping cleaners (37-2012)](https://www.onetonline.org/link/summary/37-2012.00), median wage 2025, BLS Occupational Employment and Wage Statistics via O*NET OnLine. onetonline.org.
+- [2026 standard mileage rate](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents), IRS (IR-2025-128). irs.gov.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.
+- [Estimated taxes FAQ](https://www.irs.gov/faqs/estimated-tax), IRS (irs.gov, updated October 2, 2026), and [2026 Form 1040-ES](https://www.irs.gov/pub/irs-pdf/f1040es.pdf).
+- Taxable services: [Texas Comptroller (Pub. 94-111)](https://comptroller.texas.gov/taxes/publications/94-111.php); [New York Department of Taxation and Finance](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/quick_reference_guide_for_taxable_and_exempt_property_and_services.htm); [Ohio Department of Taxation (ST 2002-04)](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/sales_and_use/information_releases/ST2002-0409-09-2015SUTInformationRelease.pdf); [Pennsylvania Business One-Stop Hub](https://hub.business.pa.gov/Home/HelpCenterDetail/CleaningBusinesses); [Iowa Department of Revenue](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowa-sales-and-use-tax-taxable-services).
+- [Deep cleaning cost](https://www.care.com/c/deep-cleaning-cost/) (add-ons), Care.com. care.com, updated August 10, 2026.

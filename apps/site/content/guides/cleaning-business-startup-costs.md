@@ -98,19 +98,19 @@ It's wise. Most published policies for small cleaning businesses cost $42–$51 
 
 ## Sources
 
-- Uline product pages for microfiber towels (S-23383), the mop system (H-4506) and pad (S-20083), spray bottles (S-7273), caddy (H-2556), Simple Green (S-7290), Windex (S-17246), Clorox Clean-Up (S-23910), Scrubbing Bubbles (S-21457), scrub brushes (H-3566), gloves (S-12549L) and liners (S-23038W). uline.com, prices seen November 17, 2026.
-- Sanitaire Tradition SC888N, Quill. quill.com, price seen November 17, 2026.
-- House cleaning insurance cost, Insureon. insureon.com, updated September 1, 2026.
-- Janitorial insurance cost, Simply Business. simplybusiness.com, modified October 28, 2026.
-- Janitorial insurance cost, Next Insurance. nextinsurance.com, data updated October 2026.
-- Janitorial service bonds, SuretyBonds.com. suretybonds.com, undated.
-- Choose a business structure, U.S. Small Business Administration. sba.gov.
-- Get an employer identification number, IRS. irs.gov, reviewed October 16, 2026.
-- Form 205 (certificate of formation), Texas Secretary of State, rev. 09/26; Florida Division of Corporations LLC fees; New York Department of State fee schedules.
-- Google Business Profile help: eligibility and cost. support.google.com.
-- Business cards and yard signs, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Nextdoor Ads. business.nextdoor.com.
-- Background check pricing, Checkr. checkr.com.
-- 2026 standard mileage rate, IRS (IR-2025-128, December 2025); midyear increase reported by the Journal of Accountancy, July 15, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
+- Uline product pages for [microfiber towels (S-23383)](https://www.uline.com/Product/Detail/S-23383), [the mop system (H-4506)](https://www.uline.com/Product/Detail/H-4506) and [pad (S-20083)](https://www.uline.com/Product/Detail/S-20083), [spray bottles (S-7273)](https://www.uline.com/Product/Detail/S-7273), [caddy (H-2556)](https://www.uline.com/Product/Detail/H-2556), [Simple Green (S-7290)](https://www.uline.com/Product/Detail/S-7290), [Windex (S-17246)](https://www.uline.com/Product/Detail/S-17246), [Clorox Clean-Up (S-23910)](https://www.uline.com/Product/Detail/S-23910), [Scrubbing Bubbles (S-21457)](https://www.uline.com/Product/Detail/S-21457), [scrub brushes (H-3566)](https://www.uline.com/Product/Detail/H-3566), [gloves (S-12549L)](https://www.uline.com/Product/Detail/S-12549L) and [liners (S-23038W)](https://www.uline.com/Product/Detail/S-23038W). uline.com, prices seen November 17, 2026.
+- [Sanitaire Tradition SC888N](https://www.quill.com/sanitaire-tradition-commercial-corded-upright-vacuum-red-sc888n/cbs/55435792.html), Quill. quill.com, price seen November 17, 2026.
+- [House cleaning insurance cost](https://www.insureon.com/cleaning-business-insurance/house-cleaners/cost), Insureon. insureon.com, updated September 1, 2026.
+- [Janitorial insurance cost](https://www.simplybusiness.com/business-insurance/janitorial-insurance/cost/), Simply Business. simplybusiness.com, modified October 28, 2026.
+- [Janitorial insurance cost](https://www.nextinsurance.com/business/janitorial-insurance/cost/), Next Insurance. nextinsurance.com, data updated October 2026.
+- [Janitorial service bonds](https://www.suretybonds.com/commercial/janitorial-service-bonds), SuretyBonds.com. suretybonds.com, undated.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), U.S. Small Business Administration. sba.gov.
+- [Get an employer identification number](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS. irs.gov, reviewed October 16, 2026.
+- [Form 205 (certificate of formation)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf), Texas Secretary of State, rev. 09/26; [Florida Division of Corporations LLC fees](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State fee schedules](https://dos.ny.gov/fee-schedules).
+- [Google Business Profile help: eligibility and cost](https://support.google.com/business/answer/7039811?hl=en). support.google.com.
+- [Business cards](https://www.vistaprint.com/business-cards) and [yard signs](https://www.vistaprint.com/signs-posters/yard-signs), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Nextdoor Ads](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad). business.nextdoor.com.
+- [Background check pricing](https://checkr.com/pricing), Checkr. checkr.com.
+- [2026 standard mileage rate](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents), IRS (IR-2025-128, December 2025); midyear increase reported by the [Journal of Accountancy](https://www.journalofaccountancy.com/news/2026/jul/irs-raises-standard-mileage-rates-for-remainder-of-2026/), July 15, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.

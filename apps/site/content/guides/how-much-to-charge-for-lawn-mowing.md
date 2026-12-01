@@ -95,14 +95,14 @@ Stripe charges 2.9% + 30¢ online and 2.7% + 5¢ in person. Square's free plan c
 
 ## Sources
 
-- Lawn mowing prices, LawnStarter. lawnstarter.com, updated November 4, 2026.
-- Lawn care prices (aeration, leaf removal, cleanup, fertilization, bush trimming), LawnStarter. lawnstarter.com, updated October 5, 2026.
-- Grounds maintenance workers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov (median pay, May 2025).
-- Gasoline and diesel fuel update, U.S. Energy Information Administration. eia.gov, week of November 9, 2026.
-- Standard mileage rates, IRS. irs.gov.
-- Route density: practices to avoid, National Association of Landscape Professionals. blog.landscapeprofessionals.org, August 3, 2021.
-- Certification standards for pesticide applicators, U.S. EPA. epa.gov, updated March 6, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Taxable lawn care: Texas Comptroller (Pub. 94-112); New York Department of Taxation and Finance; Ohio Department of Taxation (ST 2002-04); 61 Pa. Code §55.6; Iowa Department of Revenue; South Dakota Department of Revenue; Washington Department of Revenue.
-- Yard cleanup prices, LawnStarter. lawnstarter.com, updated November 3, 2026.
-- Grounds maintenance workers (seasonal work), Occupational Outlook Handbook, BLS. bls.gov, modified September 14, 2026.
+- [Lawn mowing prices](https://www.lawnstarter.com/blog/cost/lawn-mowing-price/), LawnStarter. lawnstarter.com, updated November 4, 2026.
+- [Lawn care prices](https://www.lawnstarter.com/blog/cost/lawn-care-price/) (aeration, leaf removal, cleanup, fertilization, bush trimming), LawnStarter. lawnstarter.com, updated October 5, 2026.
+- [Grounds maintenance workers, Occupational Outlook Handbook](https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm), U.S. Bureau of Labor Statistics. bls.gov (median pay, May 2025).
+- [Gasoline and diesel fuel update](https://www.eia.gov/petroleum/gasdiesel/), U.S. Energy Information Administration. eia.gov, week of November 9, 2026.
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov.
+- [Route density: practices to avoid](https://blog.landscapeprofessionals.org/route-density-practices-to-avoid/), National Association of Landscape Professionals. blog.landscapeprofessionals.org, August 3, 2021.
+- [Certification standards for pesticide applicators](https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators), U.S. EPA. epa.gov, updated March 6, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- Taxable lawn care: [Texas Comptroller (Pub. 94-112)](https://comptroller.texas.gov/taxes/publications/94-112.php); [New York Department of Taxation and Finance](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/landscapers.htm); [Ohio Department of Taxation (ST 2002-04)](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/sales_and_use/information_releases/ST2002-0409-09-2015SUTInformationRelease.pdf); [61 Pa. Code §55.6](https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/061/chapter55/s55.6.html); [Iowa Department of Revenue](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowa-sales-and-use-tax-taxable-services); [South Dakota Department of Revenue](https://dor.sd.gov/media/gsinydrd/landscaping.pdf); [Washington Department of Revenue](https://dor.wa.gov/education/industry-guides/landscaping-horticultural-and-trail-grooming-services).
+- [Yard cleanup prices](https://www.lawnstarter.com/blog/cost/yard-cleanup-price/), LawnStarter. lawnstarter.com, updated November 3, 2026.
+- [Grounds maintenance workers](https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm) (seasonal work), Occupational Outlook Handbook, BLS. bls.gov, modified September 14, 2026.

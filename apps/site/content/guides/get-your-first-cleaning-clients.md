@@ -73,11 +73,11 @@ Work it out from your schedule. For example, two cleans a day, five days a week,
 
 ## Sources
 
-- Manage your service areas (service-area businesses, hiding your address, up to 20 areas, about 2 hours' drive), Google Business Profile Help. support.google.com.
-- Business Profile eligibility and cost ("at no charge"), Google Business Profile Help. support.google.com.
-- Advertise with Nextdoor Ads ("for less than $5/day"). business.nextdoor.com.
-- Yard signs and business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- How to get cleaning clients (start with people you know, door hangers, rank on Google early), Quo. quo.com, undated.
-- Guidelines for representing your business (business name), Google Business Profile Help. support.google.com.
-- Tips to get more reviews, Google Business Profile Help. support.google.com.
-- Incentivized or biased reviews, Google Maps contribution policy. support.google.com.
+- [Manage your service areas](https://support.google.com/business/answer/9157481) (service-area businesses, hiding your address, up to 20 areas, about 2 hours' drive), Google Business Profile Help. support.google.com.
+- [Business Profile eligibility and cost](https://support.google.com/business/answer/7039811?hl=en) ("at no charge"), Google Business Profile Help. support.google.com.
+- [Advertise with Nextdoor Ads](https://business.nextdoor.com/en-us/local/advertise-with-nextdoor-broad) ("for less than $5/day"). business.nextdoor.com.
+- [Yard signs](https://www.vistaprint.com/signs-posters/yard-signs) and [business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [How to get cleaning clients](https://quo.com/blog/how-to-get-cleaning-clients/) (start with people you know, door hangers, rank on Google early), Quo. quo.com, undated.
+- [Guidelines for representing your business](https://support.google.com/business/answer/3038177) (business name), Google Business Profile Help. support.google.com.
+- [Tips to get more reviews](https://support.google.com/business/answer/3474122), Google Business Profile Help. support.google.com.
+- [Incentivized or biased reviews](https://support.google.com/contributionpolicy/answer/7400114), Google Maps contribution policy. support.google.com.

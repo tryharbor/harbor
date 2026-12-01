@@ -86,11 +86,11 @@ Stripe charges 2.9% + 30¢ online and 2.7% + 5¢ in person. Square's free plan c
 
 ## Sources
 
-- Photographer prices and wedding photographer prices, Thumbtack. thumbtack.com, updated October 28, 2026.
-- Average wedding cost (2026 Real Weddings Study), The Knot. theknot.com, updated June 24, 2026.
-- How much does a wedding photographer cost?, Zola. zola.com, updated February 19, 2026.
-- Photographers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov, modified August 27, 2026 (median pay, May 2025).
-- Finding new photography clients: 7 tips and strategies, Professional Photographers of America. ppa.com, June 23, 2025.
-- Standard mileage rates, IRS. irs.gov, updated July 28, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Photography sales tax: Texas Comptroller (Pub. 96-259, 01/2026); New York Department of Taxation and Finance (TSB-A-24(44)S, October 8, 2024); Pennsylvania Business One-Stop Hub (photography and videography businesses); Iowa Department of Revenue (photography and retouching services); Washington Department of Revenue (photography tax guide).
+- [Photographer prices](https://www.thumbtack.com/p/photographer-prices) and [wedding photographer prices](https://www.thumbtack.com/p/wedding-photographer-prices), Thumbtack. thumbtack.com, updated October 28, 2026.
+- [Average wedding cost (2026 Real Weddings Study)](https://www.theknot.com/content/average-wedding-cost), The Knot. theknot.com, updated June 24, 2026.
+- [How much does a wedding photographer cost?](https://www.zola.com/expert-advice/how-much-does-a-wedding-photographer-cost), Zola. zola.com, updated February 19, 2026.
+- [Photographers, Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/photographers.htm), U.S. Bureau of Labor Statistics. bls.gov, modified August 27, 2026 (median pay, May 2025).
+- [Finding new photography clients: 7 tips and strategies](https://www.ppa.com/articles/finding-new-photography-clients-7-tips-and-strategies), Professional Photographers of America. ppa.com, June 23, 2025.
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov, updated July 28, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- Photography sales tax: [Texas Comptroller (Pub. 96-259, 01/2026)](https://comptroller.texas.gov/taxes/publications/96-259.php); [New York Department of Taxation and Finance (TSB-A-24(44)S, October 8, 2024)](https://www.tax.ny.gov/pubs_and_bulls/advisory_opinions/sales/24-44s.htm); [Pennsylvania Business One-Stop Hub (photography and videography businesses)](https://hub.business.pa.gov/Home/HelpCenterDetail/PhotographyVideographyBusinesses); [Iowa Department of Revenue (photography and retouching services)](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/photography-and-retouching-services); [Washington Department of Revenue (photography tax guide)](https://dor.wa.gov/education/industry-guides/photography-tax-guide).

@@ -114,19 +114,19 @@ It depends on the state. Colorado and Connecticut license groomers; Pennsylvania
 
 ## Sources
 
-- Grooming tables, tubs, dryers, clippers, blades, shears, brushes, nail tools, shampoo, conditioner, towels and grooming loops, Ryan's Pet Supplies. ryanspet.com, prices seen November 17, 2026.
-- Dog grooming trailer (7x16), Hunt's Custom Cargo. huntscustomcargo.com, price seen November 17, 2026.
-- Pre-owned grooming vans, Wag'n Tails. wagntails.com, prices seen November 17, 2026.
-- Groomer insurance cost (updated July 10, 2025) and mobile pet groomer insurance cost (updated July 11, 2025), Insureon. insureon.com.
-- Pet groomer insurance, Pet Care Insurance. petcareins.com, seen November 17, 2026.
-- PACFA licensing, Colorado Department of Agriculture. ag.colorado.gov.
-- Connecticut General Statutes §22-344(c) (grooming facility license). cga.ct.gov.
-- Animal groomers, Pennsylvania Business One-Stop Hub, revised May 7, 2026. hub.business.pa.gov.
-- New York Agriculture and Markets Law §353-E (heated cage dryers). nysenate.gov.
-- Pick your business location (zoning), U.S. Small Business Administration. sba.gov.
-- Choose a business structure, SBA (sba.gov); get an EIN, IRS (irs.gov).
-- LLC filing fees: Texas Secretary of State (Form 205); Florida Division of Corporations; New York Department of State.
-- Standard mileage rates, IRS. irs.gov, updated July 28, 2026.
-- Business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
+- [Grooming tables](https://ryanspet.com/equipment/grooming-tables), [tubs](https://ryanspet.com/equipment/grooming-tubs), [dryers](https://ryanspet.com/equipment/dryers), [clippers](https://ryanspet.com/clippers-blades-shears/clippers), [blades](https://ryanspet.com/clippers-blades-shears/blades), [shears](https://ryanspet.com/clippers-blades-shears/grooming-shears), [brushes](https://ryanspet.com/grooming-supplies/brushes-and-combs), [nail tools](https://ryanspet.com/health-wellness/nail-care), [shampoo](https://ryanspet.com/shampoo-coat-care/shampoo-conditioner), [conditioner](https://ryanspet.com/shampoo-coat-care/conditioner), [towels and grooming loops](https://ryanspet.com/equipment/arms-loops-accessories), Ryan's Pet Supplies. ryanspet.com, prices seen November 17, 2026.
+- [Dog grooming trailer (7x16)](https://huntscustomcargo.com/shop/dog-grooming-trailer/), Hunt's Custom Cargo. huntscustomcargo.com, price seen November 17, 2026.
+- [Pre-owned grooming vans](https://www.wagntails.com/pre-owned-grooming-vans/), Wag'n Tails. wagntails.com, prices seen November 17, 2026.
+- [Groomer insurance cost](https://www.insureon.com/pet-care-business-insurance/groomers/cost) (updated July 10, 2025) and [mobile pet groomer insurance cost](https://www.insureon.com/pet-care-business-insurance/mobile-pet-groomers/cost) (updated July 11, 2025), Insureon. insureon.com.
+- [Pet groomer insurance](https://www.petcareins.com/pet-groomer-insurance/), Pet Care Insurance. petcareins.com, seen November 17, 2026.
+- [PACFA licensing](https://ag.colorado.gov/animal-welfare/pet-animal-care-facilities-act-pacfa/pacfa-licensing), Colorado Department of Agriculture. ag.colorado.gov.
+- [Connecticut General Statutes §22-344(c)](https://www.cga.ct.gov/current/pub/chap_435.htm#sec_22-344) (grooming facility license). cga.ct.gov.
+- [Animal groomers](https://hub.business.pa.gov/Home/HelpCenterDetail/AnimalGroomers), Pennsylvania Business One-Stop Hub, revised May 7, 2026. hub.business.pa.gov.
+- [New York Agriculture and Markets Law §353-E](https://www.nysenate.gov/legislation/laws/AGM/353-E) (heated cage dryers). nysenate.gov.
+- [Pick your business location (zoning)](https://www.sba.gov/counseling/launch-your-business/#business-location), U.S. Small Business Administration. sba.gov.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), SBA (sba.gov); [get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS (irs.gov).
+- LLC filing fees: [Texas Secretary of State (Form 205)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State](https://dos.ny.gov/forming-limited-liability-company-new-york).
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov, updated July 28, 2026.
+- [Business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.

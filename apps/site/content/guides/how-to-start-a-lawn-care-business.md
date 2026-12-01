@@ -112,26 +112,26 @@ Fall cleanups and leaf removal carry the work into late autumn, and some lawn ca
 
 ## Sources
 
-- Lawn mowing prices, LawnStarter. lawnstarter.com, updated November 4, 2026.
-- Recycler 22" Personal Pace (21465) and TimeCutter 42" (77404), Toro; Commercial 21 X-Series, Exmark; FS 91 R, FC 91 and safety gear, Stihl USA. Prices seen November 17, 2026.
-- Lawn care business insurance cost, Insureon (insureon.com, updated September 28, 2026); lawn care insurance cost, Next Insurance (nextinsurance.com, data updated October 2026).
-- Choose a business structure, U.S. Small Business Administration (sba.gov); get an EIN, IRS (irs.gov).
-- LLC filing fees: Texas Secretary of State; Florida Division of Corporations; New York Department of State.
-- Certification standards for pesticide applicators, U.S. EPA. epa.gov, updated March 6, 2026.
-- C-27 landscaping classification, and "Gardener or landscaper: what's the difference?", California Contractors State License Board. cslb.ca.gov.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
-- Grounds maintenance workers, Occupational Outlook Handbook, U.S. Bureau of Labor Statistics. bls.gov.
-- Manage your service areas, Google Business Profile Help. support.google.com.
-- Landscaping and lawn care (Pub. 94-112, 03/2022), Texas Comptroller. comptroller.texas.gov.
-- Hiring household help, New York Department of Taxation and Finance. tax.ny.gov, updated August 10, 2026.
-- Information release ST 2002-04, Ohio Department of Taxation, updated September 2015. tax.ohio.gov.
-- 61 Pa. Code §55.6 (lawn care services), Pennsylvania (via the Legal Information Institute, law.cornell.edu).
-- Landscaping, lawn care and snow removal, Iowa Department of Revenue. revenue.iowa.gov.
-- Landscaping and lawn care tax fact, South Dakota Department of Revenue, June 2024. dor.sd.gov.
-- Landscaping, horticultural and trail grooming services, Washington Department of Revenue. dor.wa.gov.
-- Independent contractor (self-employed) or employee?, IRS. irs.gov, reviewed May 19, 2026.
-- Publication 15 (2026), Employer's Tax Guide (Form 1099-NEC threshold), IRS. irs.gov.
-- Workers' compensation insurance, National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
-- Publication 583, Starting a business and keeping records, IRS (12/2024); open a business bank account, SBA. irs.gov; sba.gov.
-- How long should I keep records?, IRS. irs.gov, reviewed June 30, 2026.
+- [Lawn mowing prices](https://www.lawnstarter.com/blog/cost/lawn-mowing-price/), LawnStarter. lawnstarter.com, updated November 4, 2026.
+- [Recycler 22" Personal Pace (21465)](https://www.toro.com/en/product/21465) and [TimeCutter 42" (77404)](https://www.toro.com/en/product/77404), Toro; [Commercial 21 X-Series](https://www.exmark.com/mowers/walk-behind/commercial-21/commercial21-x-series/ecx180gka21000), Exmark; [FS 91 R](https://www.stihlusa.com/en/p/brushcutters-grass-trimmers-clearing-saws-fs-91-gasoline-grass-trimmer-1027237), [FC 91](https://www.stihlusa.com/en/p/edgers-fc-91-1043001) and safety gear, Stihl USA. Prices seen November 17, 2026.
+- [Lawn care business insurance cost](https://www.insureon.com/landscaping-business-insurance/lawn-care/cost), Insureon (insureon.com, updated September 28, 2026); [lawn care insurance cost](https://www.nextinsurance.com/business/lawn-care-insurance/cost/), Next Insurance (nextinsurance.com, data updated October 2026).
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), U.S. Small Business Administration (sba.gov); [get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS (irs.gov).
+- LLC filing fees: [Texas Secretary of State](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/); [New York Department of State](https://dos.ny.gov/fee-schedules).
+- [Certification standards for pesticide applicators](https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators), U.S. EPA. epa.gov, updated March 6, 2026.
+- [C-27 landscaping classification](https://www.cslb.ca.gov/About_us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C27), and "[Gardener or landscaper: what's the difference?](https://www.cslb.ca.gov/Resources/Consumer%20Education/GardenerOrLandscaperWhatsTheDifference.pdf)", California Contractors State License Board. cslb.ca.gov.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.
+- [Grounds maintenance workers, Occupational Outlook Handbook](https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm), U.S. Bureau of Labor Statistics. bls.gov.
+- [Manage your service areas](https://support.google.com/business/answer/9157481), Google Business Profile Help. support.google.com.
+- [Landscaping and lawn care (Pub. 94-112, 03/2022)](https://comptroller.texas.gov/taxes/publications/94-112.php), Texas Comptroller. comptroller.texas.gov.
+- [Hiring household help](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/mu/hiring_household_help.htm), New York Department of Taxation and Finance. tax.ny.gov, updated August 10, 2026.
+- [Information release ST 2002-04](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/sales_and_use/information_releases/ST2002-0409-09-2015SUTInformationRelease.pdf), Ohio Department of Taxation, updated September 2015 (note 2: lawn care is taxable once sales pass $5,000 a year, R.C. 5739.01(B)(3)(g)). tax.ohio.gov.
+- [61 Pa. Code §55.6 (lawn care services)](https://www.law.cornell.edu/regulations/pennsylvania/61-Pa-Code-SS-55-6), Pennsylvania (via the Legal Information Institute, law.cornell.edu).
+- [Landscaping, lawn care and snow removal](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/landscaping-lawn-care-snow-removal-tree-services), Iowa Department of Revenue. revenue.iowa.gov.
+- [Landscaping and lawn care tax fact](https://dor.sd.gov/media/gsinydrd/landscaping.pdf), South Dakota Department of Revenue, June 2024. dor.sd.gov.
+- [Landscaping, horticultural and trail grooming services](https://dor.wa.gov/education/industry-guides/landscaping-horticultural-and-trail-grooming-services), Washington Department of Revenue. dor.wa.gov.
+- [Independent contractor (self-employed) or employee?](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee), IRS. irs.gov, reviewed May 19, 2026.
+- [Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15) (Form 1099-NEC threshold), IRS. irs.gov.
+- [Workers' compensation insurance](https://content.naic.org/insurance-topics/workers'-compensation-insurance), National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
+- [Publication 583, Starting a business and keeping records](https://www.irs.gov/publications/p583), IRS (12/2024); [open a business bank account](https://www.sba.gov/counseling/launch-your-business/#bank-account), SBA. irs.gov; sba.gov.
+- [How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records), IRS. irs.gov, reviewed June 30, 2026.

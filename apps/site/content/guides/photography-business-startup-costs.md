@@ -103,22 +103,22 @@ For many new photographers, yes: the Full plan ($323 a year) includes up to $15,
 
 ## Sources
 
-- EOS R50, EOS R10, EOS R8, RF 50mm F1.8 STM, RF 24–70mm F2.8L IS USM, RF 70–200mm F4 L and F2.8 L Z, Speedlite EL-10 and EL-5, Canon USA store. usa.canon.com, prices seen November 17, 2026.
-- Z5II, Nikon USA store. nikonusa.com, price seen November 17, 2026.
-- Sony a7 IV, Pictureline (authorized Sony dealer). pictureline.com, price seen November 17, 2026.
-- Extreme PRO SD cards, SanDisk. sandisk.com, price seen November 17, 2026.
-- Photography plans, Adobe. adobe.com, seen November 17, 2026.
-- Pricing: Pixieset (pixieset.com), Pic-Time (pic-time.com), ShootProof (shootproof.com), Backblaze (backblaze.com). Seen November 17, 2026.
-- Photography and video business insurance cost, Insureon. insureon.com, updated February 24, 2026.
-- Photographer insurance cost, NEXT Insurance. nextinsurance.com, premiums as of April 1, 2026.
-- Photography insurance, Full Frame Insurance. fullframeinsurance.com, seen November 17, 2026.
-- Join PPA (membership levels and benefits), Professional Photographers of America. ppa.com, seen November 17, 2026.
-- Fees, U.S. Copyright Office (copyright.gov), and the final rule on new fees from January 5, 2027 (Federal Register document 2026-23415); Circular 42, group registration of photographs.
-- Become a drone pilot (Part 107), Federal Aviation Administration. faa.gov, updated June 9, 2026.
-- Apply for licenses and permits (zoning), U.S. Small Business Administration. sba.gov.
-- Choose a business structure, SBA (sba.gov); get an EIN, IRS (irs.gov).
-- LLC filing fees: Texas Secretary of State (Form 205); Florida Division of Corporations; New York Department of State.
-- Standard mileage rates, IRS. irs.gov, updated July 28, 2026.
-- Business cards, Vistaprint. vistaprint.com, prices seen November 17, 2026.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
+- [EOS R50](https://www.usa.canon.com/shop/p/eos-r50), [EOS R10](https://www.usa.canon.com/shop/p/eos-r10), [EOS R8](https://www.usa.canon.com/shop/p/eos-r8), [RF 50mm F1.8 STM](https://www.usa.canon.com/shop/p/rf50mm-f1-8-stm), [RF 24–70mm F2.8L IS USM](https://www.usa.canon.com/shop/p/rf24-70mm-f2-8l-is-usm), [RF 70–200mm F4 L](https://www.usa.canon.com/shop/p/rf70-200mm-f4-l-is-usm) and [F2.8 L Z](https://www.usa.canon.com/shop/p/rf70-200mm-f2-8-l-is-usm-z), [Speedlite EL-10](https://www.usa.canon.com/shop/p/speedlite-el-10) and [EL-5](https://www.usa.canon.com/shop/p/speedlite-el-5), Canon USA store. usa.canon.com, prices seen November 17, 2026.
+- [Z5II](https://www.nikonusa.com/p/z5ii/1680/overview), Nikon USA store. nikonusa.com, price seen November 17, 2026.
+- [Sony a7 IV](https://www.pictureline.com/products/sony-alpha-a7-iv-digital-camera-body), Pictureline (authorized Sony dealer). pictureline.com, price seen November 17, 2026.
+- [Extreme PRO SD cards](https://www.sandisk.com/products/memory-cards/sd-cards/sandisk-extreme-pro-uhs-i-sd), SanDisk. sandisk.com, price seen November 17, 2026.
+- [Photography plans](https://www.adobe.com/creativecloud/photography/compare-plans.html), Adobe. adobe.com, seen November 17, 2026.
+- Pricing: [Pixieset](https://pixieset.com/pricing/) (pixieset.com), [Pic-Time](https://www.pic-time.com/pricing/client-delivery-suite) (pic-time.com), [ShootProof](https://www.shootproof.com/plans/) (shootproof.com), [Backblaze](https://www.backblaze.com/cloud-storage/pricing) (backblaze.com). Seen November 17, 2026.
+- [Photography and video business insurance cost](https://www.insureon.com/photography-video-business-insurance/cost), Insureon. insureon.com, updated February 24, 2026.
+- [Photographer insurance cost](https://www.nextinsurance.com/business/photographer-insurance/cost/), NEXT Insurance. nextinsurance.com, premiums as of April 1, 2026.
+- [Photography insurance](https://www.fullframeinsurance.com/photography-insurance), Full Frame Insurance. fullframeinsurance.com, seen November 17, 2026.
+- [Join PPA](https://www.ppa.com/join-now) (membership levels and benefits), Professional Photographers of America. ppa.com, seen November 17, 2026.
+- [Fees](https://www.copyright.gov/about/fees.html), U.S. Copyright Office (copyright.gov), and the final rule on new fees from January 5, 2027 ([Federal Register document 2026-23415](https://www.federalregister.gov/documents/2026/11/18/2026-23415/copyright-office-fees)); [Circular 42, group registration of photographs](https://www.copyright.gov/circs/circ42.pdf).
+- [Become a drone pilot (Part 107)](https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot), Federal Aviation Administration. faa.gov, updated June 9, 2026.
+- [Apply for licenses and permits](https://www.sba.gov/counseling/launch-your-business/#licenses-permits) (zoning), U.S. Small Business Administration. sba.gov.
+- [Choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), SBA (sba.gov); [get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS (irs.gov).
+- LLC filing fees: [Texas Secretary of State (Form 205)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State](https://dos.ny.gov/forming-limited-liability-company-new-york).
+- [Standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), IRS. irs.gov, updated July 28, 2026.
+- [Business cards](https://www.vistaprint.com/business-cards), Vistaprint. vistaprint.com, prices seen November 17, 2026.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.

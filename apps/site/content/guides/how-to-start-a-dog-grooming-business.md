@@ -118,25 +118,25 @@ About $95–$160 a visit nationally (Thumbtack, October 2026), with small dogs a
 
 ## Sources
 
-- Dog grooming prices, Thumbtack. thumbtack.com, updated October 28, 2026.
-- Pet grooming prices by dog size, Rover. rover.com, seen November 17, 2026.
-- Grooming equipment, Ryan's Pet Supplies. ryanspet.com, prices seen November 17, 2026.
-- Membership, National Dog Groomers Association of America. nationaldoggroomers.com.
-- Pick your business location (zoning) and choose a business structure, U.S. Small Business Administration. sba.gov.
-- Get an EIN, IRS. irs.gov.
-- LLC filing fees: Texas Secretary of State (Form 205); Florida Division of Corporations; New York Department of State.
-- PACFA licensing (grooming facilities, mobile groomers, secondary facilities, independent contractors), Colorado Department of Agriculture. ag.colorado.gov.
-- Connecticut General Statutes §22-344(c) (grooming facility license). cga.ct.gov.
-- Animal groomers, Pennsylvania Business One-Stop Hub, revised May 7, 2026. hub.business.pa.gov.
-- Senate Bill S387 (2026 session), New Jersey Legislature. njleg.gov.
-- New York Agriculture and Markets Law §353-E (heated cage dryers). nysenate.gov.
-- Groomer insurance cost (updated July 10, 2025) and mobile pet groomer insurance cost (updated July 11, 2025), Insureon. insureon.com.
-- Pet groomer insurance, Pet Care Insurance. petcareins.com.
-- Pricing, Stripe (stripe.com/pricing); payment fees, Square (squareup.com).
-- Self-employment tax, IRS. irs.gov, reviewed October 30, 2026.
-- Taxable grooming: Texas Comptroller (Pub. 96-259, 01/2026); Pennsylvania Business One-Stop Hub; Iowa Department of Revenue (taxable services).
-- Independent contractor (self-employed) or employee?, IRS. irs.gov, reviewed May 19, 2026.
-- Publication 15 (2026), Employer's Tax Guide (Form 1099-NEC threshold), IRS. irs.gov.
-- Workers' compensation insurance, National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
-- Publication 583, Starting a business and keeping records, IRS (12/2024); open a business bank account, SBA. irs.gov; sba.gov.
-- How long should I keep records?, IRS. irs.gov, reviewed June 30, 2026.
+- [Dog grooming prices](https://www.thumbtack.com/p/dog-grooming-prices), Thumbtack. thumbtack.com, updated October 28, 2026.
+- [Pet grooming prices by dog size](https://www.rover.com/pet-grooming/), Rover. rover.com, seen November 17, 2026.
+- [Grooming equipment](https://ryanspet.com/equipment), Ryan's Pet Supplies. ryanspet.com, prices seen November 17, 2026.
+- [Membership](https://nationaldoggroomers.com/membership), National Dog Groomers Association of America. nationaldoggroomers.com.
+- [Pick your business location (zoning)](https://www.sba.gov/counseling/launch-your-business/#business-location) and [choose a business structure](https://www.sba.gov/counseling/launch-your-business/#business-structure), U.S. Small Business Administration. sba.gov.
+- [Get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), IRS. irs.gov.
+- LLC filing fees: [Texas Secretary of State (Form 205)](https://www.sos.state.tx.us/corp/forms/205_boc.pdf); [Florida Division of Corporations](https://dos.fl.gov/sunbiz/forms/fees/llc-fees/); [New York Department of State](https://dos.ny.gov/forming-limited-liability-company-new-york).
+- [PACFA licensing](https://ag.colorado.gov/animal-welfare/pet-animal-care-facilities-act-pacfa/pacfa-licensing) (grooming facilities, mobile groomers, secondary facilities, independent contractors), Colorado Department of Agriculture. ag.colorado.gov.
+- [Connecticut General Statutes §22-344(c)](https://www.cga.ct.gov/current/pub/chap_435.htm#sec_22-344) (grooming facility license). cga.ct.gov.
+- [Animal groomers](https://hub.business.pa.gov/Home/HelpCenterDetail/AnimalGroomers), Pennsylvania Business One-Stop Hub, revised May 7, 2026. hub.business.pa.gov.
+- [Senate Bill S387 (2026 session)](https://pub.njleg.gov/Bills/2026/S0500/387_I1.HTM), New Jersey Legislature. njleg.gov.
+- [New York Agriculture and Markets Law §353-E](https://www.nysenate.gov/legislation/laws/AGM/353-E) (heated cage dryers). nysenate.gov.
+- [Groomer insurance cost](https://www.insureon.com/pet-care-business-insurance/groomers/cost) (updated July 10, 2025) and [mobile pet groomer insurance cost](https://www.insureon.com/pet-care-business-insurance/mobile-pet-groomers/cost) (updated July 11, 2025), Insureon. insureon.com.
+- [Pet groomer insurance](https://www.petcareins.com/pet-groomer-insurance/), Pet Care Insurance. petcareins.com.
+- [Pricing, Stripe](https://stripe.com/pricing) (stripe.com/pricing); [payment fees, Square](https://squareup.com/us/en/payments/our-fees) (squareup.com).
+- [Self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), IRS. irs.gov, reviewed October 30, 2026.
+- Taxable grooming: [Texas Comptroller (Pub. 96-259, 01/2026)](https://comptroller.texas.gov/taxes/publications/96-259.php); [Pennsylvania Business One-Stop Hub](https://hub.business.pa.gov/Home/HelpCenterDetail/AnimalGroomers); [Iowa Department of Revenue (taxable services)](https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowa-sales-and-use-tax-taxable-services).
+- [Independent contractor (self-employed) or employee?](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee), IRS. irs.gov, reviewed May 19, 2026.
+- [Publication 15 (2026), Employer's Tax Guide](https://www.irs.gov/publications/p15) (Form 1099-NEC threshold), IRS. irs.gov.
+- [Workers' compensation insurance](https://content.naic.org/insurance-topics/workers'-compensation-insurance), National Association of Insurance Commissioners. content.naic.org, updated January 21, 2026.
+- [Publication 583, Starting a business and keeping records](https://www.irs.gov/publications/p583), IRS (12/2024); [open a business bank account](https://www.sba.gov/counseling/launch-your-business/#bank-account), SBA. irs.gov; sba.gov.
+- [How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records), IRS. irs.gov, reviewed June 30, 2026.

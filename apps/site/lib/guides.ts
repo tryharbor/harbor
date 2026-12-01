@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { Marked } from 'marked';
-import { extractFaq, parseFrontmatter } from './blog';
+import { extractFaq, parseFrontmatter, today } from './blog';
 
 /**
  * Guides for starting a local service business (docs/marketing/content-strategy.md): markdown in content/guides/*.md.
@@ -78,7 +78,10 @@ function load(file: string): Guide {
 
 const ORDER: Kind[] = ['start', 'cost', 'price', 'customers', 'general'];
 
-/** Every guide, grouped order: by trade, then start → cost → price → customers. */
+/** A guide written ahead goes live on its `published` date, like blog posts (lib/blog.ts). */
+const isLive = (g: Guide) => process.env.BLOG_SHOW_SCHEDULED === '1' || g.published <= today();
+
+/** Every published guide, grouped order: by trade, then start → cost → price → customers. */
 export function getGuides(): Guide[] {
   let files: string[] = [];
   try {
@@ -88,7 +91,7 @@ export function getGuides(): Guide[] {
   }
   // The all-trades guides first, then each trade.
   const rank = (t: string) => (t === 'general' ? 0 : 1);
-  return files.map(load).sort((a, b) => rank(a.trade) - rank(b.trade) || a.trade.localeCompare(b.trade) || ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind) || a.slug.localeCompare(b.slug));
+  return files.map(load).filter(isLive).sort((a, b) => rank(a.trade) - rank(b.trade) || a.trade.localeCompare(b.trade) || ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind) || a.slug.localeCompare(b.slug));
 }
 
 export const getGuide = (slug: string) => getGuides().find((g) => g.slug === slug);

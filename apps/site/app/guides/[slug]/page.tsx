@@ -10,7 +10,10 @@ import { SITE } from '../../../lib/site';
 import '../../blog/blog.css';
 import '../guides.css';
 
-export const dynamicParams = false;
+// Rebuilt at most hourly, so a guide written ahead appears on its date without a deploy (see lib/guides.ts).
+export const revalidate = 3600;
+// Guides that weren't live at build time (dated later) render on their day; anything else is a 404.
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return getGuides().map((g) => ({ slug: g.slug }));

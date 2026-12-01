@@ -114,7 +114,7 @@ function load(file: string): Post {
 }
 
 /** Today where the posts are published, as YYYY-MM-DD. */
-const today = () => process.env.BLOG_TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: process.env.BLOG_TIMEZONE || 'America/Chicago' }).format(new Date());
+export const today = () => process.env.BLOG_TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: process.env.BLOG_TIMEZONE || 'America/Chicago' }).format(new Date());
 const isLive = (p: PostMeta) => process.env.BLOG_SHOW_SCHEDULED === '1' || p.date <= today();
 
 /** Every published post (dated today or earlier), newest first. */

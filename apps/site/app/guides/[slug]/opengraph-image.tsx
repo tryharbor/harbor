@@ -1,6 +1,9 @@
 import { getGuide, getGuides, KIND_LABEL, TRADES } from '../../../lib/guides';
 import { ogCard, OG_SIZE } from '../../../lib/og-card';
 
+// Guides written ahead appear on their date without a deploy (lib/guides.ts).
+export const revalidate = 3600;
+
 export const alt = 'Harbor guide';
 export const size = OG_SIZE;
 export const contentType = 'image/png';

@@ -7,6 +7,9 @@ import { KIND_LABEL, TRADES, getGuides } from '../../lib/guides';
 import { pageMeta } from '../../lib/seo';
 import './guides.css';
 
+// Guides written ahead appear on their date without a deploy (lib/guides.ts).
+export const revalidate = 3600;
+
 export const metadata: Metadata = pageMeta('/guides', {
   title: 'Guides for starting a service business',
   description: 'Plain, current guides for starting a local service business: what it costs, what to charge, and how to get your first customers. Every number sourced and dated.',

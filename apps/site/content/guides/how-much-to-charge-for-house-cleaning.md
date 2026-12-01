@@ -5,7 +5,7 @@ answer: In late 2026, a standard house clean typically goes for about $146–$20
 trade: cleaning
 kind: price
 published: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-01
 ---
 
 There are two numbers to know: what the market pays, and what you need. Charge somewhere they overlap, and lean towards the top of the market once you have reviews.
@@ -39,10 +39,10 @@ An example, with numbers you should swap for your own:
 
 - You want to pay yourself **$35 an hour**. For context, the median wage for an employed house cleaner was $17.07 an hour in 2025 (BLS), and as a business you also cover taxes, insurance and unpaid time between jobs.
 - The job takes you **3 hours**: $105.
-- A **10-mile** round trip at the IRS rate of 72.5¢ a mile: $7.25.
+- A **10-mile** round trip at the IRS rate of 76¢ a mile (from July 1, 2026): $7.60.
 - Supplies for the visit, say **$5**: $5.
-- Subtotal: $117.25.
-- Card fees: Stripe charges 2.9% + 30¢ online, so the price needs to be about **$121** to leave you $117.25.
+- Subtotal: $117.60.
+- Card fees: Stripe charges 2.9% + 30¢ online, so the price needs to be about **$121** to leave you $117.60.
 
 That's below the $146–$202 going rate for a standard clean. So you don't need to undercut anyone: you can charge $150 and still be well within the market.
 
